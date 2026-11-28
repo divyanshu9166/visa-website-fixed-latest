@@ -2,17 +2,17 @@
   "country": "Saudi Arabia",
   "slug": "saudi-arabia",
   "countryCode": "SA",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-28",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "Riyadh",
       "waitTimeB1B2": 57,
-      "waitTimeStudent": 0,
+      "waitTimeStudent": 2,
       "waitTimeOther": 31,
-      "waitTimePetition": 0,
-      "waitTimeCrewTransit": 0,
+      "waitTimePetition": 2,
+      "waitTimeCrewTransit": 2,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -77,10 +77,10 @@
     {
       "name": "Jeddah",
       "waitTimeB1B2": 71,
-      "waitTimeStudent": 0,
+      "waitTimeStudent": 2,
       "waitTimeOther": 39,
-      "waitTimePetition": 0,
-      "waitTimeCrewTransit": 0,
+      "waitTimePetition": 2,
+      "waitTimeCrewTransit": 2,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [

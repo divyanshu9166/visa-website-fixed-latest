@@ -2,17 +2,17 @@
   "country": "China",
   "slug": "china",
   "countryCode": "CN",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-28",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "Beijing",
-      "waitTimeB1B2": 28,
-      "waitTimeStudent": 2,
-      "waitTimeOther": 15,
+      "waitTimeB1B2": 1,
+      "waitTimeStudent": 5,
+      "waitTimeOther": 5,
       "waitTimePetition": 5,
-      "waitTimeCrewTransit": 1,
+      "waitTimeCrewTransit": 3,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -70,7 +70,7 @@
         },
         {
           "period": "2026-11",
-          "waitTimeB1B2": 28
+          "waitTimeB1B2": 1
         }
       ]
     },
@@ -145,10 +145,10 @@
     {
       "name": "Guangzhou",
       "waitTimeB1B2": 2,
-      "waitTimeStudent": 2,
+      "waitTimeStudent": 3,
       "waitTimeOther": 5,
       "waitTimePetition": 3,
-      "waitTimeCrewTransit": 1,
+      "waitTimeCrewTransit": 2,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [

@@ -19,7 +19,7 @@
           "caseType": "Extraordinary ability (E11)",
           "minMonths": 36,
           "maxMonths": 37.5,
-          "serviceRequestDate": "2023-10-24",
+          "serviceRequestDate": "2023-10-29",
           "history": [
             {
               "period": "2026-04",
@@ -67,7 +67,7 @@
           "caseType": "Outstanding professor or researcher (E12)",
           "minMonths": 15,
           "maxMonths": 20,
-          "serviceRequestDate": "2025-03-26",
+          "serviceRequestDate": "2025-03-31",
           "history": [
             {
               "period": "2026-04",
@@ -115,7 +115,7 @@
           "caseType": "Multinational executive or manager (E13)",
           "minMonths": 29.5,
           "maxMonths": 31,
-          "serviceRequestDate": "2024-04-26",
+          "serviceRequestDate": "2024-05-01",
           "history": [
             {
               "period": "2026-04",
@@ -163,7 +163,7 @@
           "caseType": "Advanced degree or exceptional ability (E21)",
           "minMonths": 3.5,
           "maxMonths": 7,
-          "serviceRequestDate": "2026-05-06",
+          "serviceRequestDate": "2026-05-11",
           "history": [
             {
               "period": "2026-04",
@@ -211,7 +211,7 @@
           "caseType": "Skilled worker or professional (E31; E32)",
           "minMonths": 4.5,
           "maxMonths": 8.5,
-          "serviceRequestDate": "2026-03-21",
+          "serviceRequestDate": "2026-03-26",
           "history": [
             {
               "period": "2026-04",
@@ -259,7 +259,7 @@
           "caseType": "Unskilled worker (EW3)",
           "minMonths": 8.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-07-16",
+          "serviceRequestDate": "2025-07-21",
           "history": [
             {
               "period": "2026-04",
@@ -307,7 +307,7 @@
           "caseType": "Advanced degree or exceptional ability requesting a National Interest Waiver (NIW)",
           "minMonths": 32,
           "maxMonths": 36,
-          "serviceRequestDate": "2023-12-01",
+          "serviceRequestDate": "2023-12-06",
           "history": [
             {
               "period": "2026-04",
@@ -355,7 +355,7 @@
           "caseType": "Schedule A Nurses",
           "minMonths": 26.5,
           "maxMonths": 28,
-          "serviceRequestDate": "2024-07-26",
+          "serviceRequestDate": "2024-07-31",
           "history": [
             {
               "period": "2026-04",

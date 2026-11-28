@@ -2,17 +2,17 @@
   "country": "India",
   "slug": "india",
   "countryCode": "IN",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-28",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "New Delhi",
       "waitTimeB1B2": 7,
-      "waitTimeStudent": 11,
+      "waitTimeStudent": 9,
       "waitTimeOther": 5,
-      "waitTimePetition": 3,
-      "waitTimeCrewTransit": 3,
+      "waitTimePetition": 2,
+      "waitTimeCrewTransit": 2,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -76,9 +76,9 @@
     },
     {
       "name": "Mumbai",
-      "waitTimeB1B2": 12,
-      "waitTimeStudent": 12,
-      "waitTimeOther": 7,
+      "waitTimeB1B2": 9,
+      "waitTimeStudent": 9,
+      "waitTimeOther": 5,
       "waitTimePetition": 2,
       "waitTimeCrewTransit": 1,
       "hasEmergencyAppointments": false,
@@ -138,17 +138,17 @@
         },
         {
           "period": "2026-11",
-          "waitTimeB1B2": 12
+          "waitTimeB1B2": 9
         }
       ]
     },
     {
       "name": "Chennai",
-      "waitTimeB1B2": 7,
-      "waitTimeStudent": 7,
+      "waitTimeB1B2": 6,
+      "waitTimeStudent": 6,
       "waitTimeOther": 5,
-      "waitTimePetition": 2,
-      "waitTimeCrewTransit": null,
+      "waitTimePetition": 3,
+      "waitTimeCrewTransit": 0,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -206,15 +206,15 @@
         },
         {
           "period": "2026-11",
-          "waitTimeB1B2": 7
+          "waitTimeB1B2": 6
         }
       ]
     },
     {
       "name": "Hyderabad",
-      "waitTimeB1B2": 10,
+      "waitTimeB1B2": 9,
       "waitTimeStudent": 10,
-      "waitTimeOther": 6,
+      "waitTimeOther": 5,
       "waitTimePetition": 6,
       "waitTimeCrewTransit": 0,
       "hasEmergencyAppointments": false,
@@ -274,16 +274,16 @@
         },
         {
           "period": "2026-11",
-          "waitTimeB1B2": 10
+          "waitTimeB1B2": 9
         }
       ]
     },
     {
       "name": "Kolkata",
-      "waitTimeB1B2": 8,
-      "waitTimeStudent": 8,
+      "waitTimeB1B2": 9,
+      "waitTimeStudent": 9,
       "waitTimeOther": 5,
-      "waitTimePetition": 1,
+      "waitTimePetition": 2,
       "waitTimeCrewTransit": null,
       "hasEmergencyAppointments": false,
       "notes": "",
@@ -342,7 +342,7 @@
         },
         {
           "period": "2026-11",
-          "waitTimeB1B2": 8
+          "waitTimeB1B2": 9
         }
       ]
     }

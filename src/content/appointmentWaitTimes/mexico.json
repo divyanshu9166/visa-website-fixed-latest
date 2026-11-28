@@ -2,7 +2,7 @@
   "country": "Mexico",
   "slug": "mexico",
   "countryCode": "MX",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-28",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
@@ -145,7 +145,7 @@
     {
       "name": "Tijuana",
       "waitTimeB1B2": 94,
-      "waitTimeStudent": 2,
+      "waitTimeStudent": 1,
       "waitTimeOther": 52,
       "waitTimePetition": 0,
       "waitTimeCrewTransit": 0,
