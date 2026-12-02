@@ -19,7 +19,7 @@
           "caseType": "Removal of lawful permanent resident conditions (immigrant investors)",
           "minMonths": 27,
           "maxMonths": 76,
-          "serviceRequestDate": "2020-08-12",
+          "serviceRequestDate": "2020-08-14",
           "history": [
             {
               "period": "2026-04",
@@ -58,6 +58,11 @@
             },
             {
               "period": "2026-11",
+              "min": 27,
+              "max": 76
+            },
+            {
+              "period": "2026-12",
               "min": 27,
               "max": 76
             }

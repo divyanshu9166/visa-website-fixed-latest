@@ -2,7 +2,7 @@
   "country": "South Africa",
   "slug": "south-africa",
   "countryCode": "ZA",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-02",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
@@ -71,6 +71,10 @@
         {
           "period": "2026-11",
           "waitTimeB1B2": 84
+        },
+        {
+          "period": "2026-12",
+          "waitTimeB1B2": 84
         }
       ]
     },
@@ -138,6 +142,10 @@
         },
         {
           "period": "2026-11",
+          "waitTimeB1B2": 70
+        },
+        {
+          "period": "2026-12",
           "waitTimeB1B2": 70
         }
       ]

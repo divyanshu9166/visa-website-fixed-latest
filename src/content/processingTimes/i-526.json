@@ -19,7 +19,7 @@
           "caseType": "Immigrant Petition by Standalone Investor",
           "minMonths": 38,
           "maxMonths": 41,
-          "serviceRequestDate": "2023-07-05",
+          "serviceRequestDate": "2023-07-07",
           "history": [
             {
               "period": "2026-04",
@@ -58,6 +58,11 @@
             },
             {
               "period": "2026-11",
+              "min": 38,
+              "max": 41
+            },
+            {
+              "period": "2026-12",
               "min": 38,
               "max": 41
             }

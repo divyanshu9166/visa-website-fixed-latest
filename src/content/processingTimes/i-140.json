@@ -19,7 +19,7 @@
           "caseType": "Extraordinary ability (E11)",
           "minMonths": 36,
           "maxMonths": 37.5,
-          "serviceRequestDate": "2023-10-29",
+          "serviceRequestDate": "2023-10-31",
           "history": [
             {
               "period": "2026-04",
@@ -60,6 +60,11 @@
               "period": "2026-11",
               "min": 36,
               "max": 37.5
+            },
+            {
+              "period": "2026-12",
+              "min": 36,
+              "max": 37.5
             }
           ]
         },
@@ -67,7 +72,7 @@
           "caseType": "Outstanding professor or researcher (E12)",
           "minMonths": 15,
           "maxMonths": 20,
-          "serviceRequestDate": "2025-03-31",
+          "serviceRequestDate": "2025-04-02",
           "history": [
             {
               "period": "2026-04",
@@ -108,6 +113,11 @@
               "period": "2026-11",
               "min": 15,
               "max": 20
+            },
+            {
+              "period": "2026-12",
+              "min": 15,
+              "max": 20
             }
           ]
         },
@@ -115,7 +125,7 @@
           "caseType": "Multinational executive or manager (E13)",
           "minMonths": 29.5,
           "maxMonths": 31,
-          "serviceRequestDate": "2024-05-01",
+          "serviceRequestDate": "2024-05-03",
           "history": [
             {
               "period": "2026-04",
@@ -156,6 +166,11 @@
               "period": "2026-11",
               "min": 29.5,
               "max": 31
+            },
+            {
+              "period": "2026-12",
+              "min": 29.5,
+              "max": 31
             }
           ]
         },
@@ -163,7 +178,7 @@
           "caseType": "Advanced degree or exceptional ability (E21)",
           "minMonths": 3.5,
           "maxMonths": 7,
-          "serviceRequestDate": "2026-05-11",
+          "serviceRequestDate": "2026-05-13",
           "history": [
             {
               "period": "2026-04",
@@ -204,6 +219,11 @@
               "period": "2026-11",
               "min": 3.5,
               "max": 7
+            },
+            {
+              "period": "2026-12",
+              "min": 3.5,
+              "max": 7
             }
           ]
         },
@@ -211,7 +231,7 @@
           "caseType": "Skilled worker or professional (E31; E32)",
           "minMonths": 4.5,
           "maxMonths": 8.5,
-          "serviceRequestDate": "2026-03-26",
+          "serviceRequestDate": "2026-03-28",
           "history": [
             {
               "period": "2026-04",
@@ -252,6 +272,11 @@
               "period": "2026-11",
               "min": 4.5,
               "max": 8.5
+            },
+            {
+              "period": "2026-12",
+              "min": 4.5,
+              "max": 8.5
             }
           ]
         },
@@ -259,7 +284,7 @@
           "caseType": "Unskilled worker (EW3)",
           "minMonths": 8.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-07-21",
+          "serviceRequestDate": "2025-07-23",
           "history": [
             {
               "period": "2026-04",
@@ -300,6 +325,11 @@
               "period": "2026-11",
               "min": 8.5,
               "max": 16.5
+            },
+            {
+              "period": "2026-12",
+              "min": 8.5,
+              "max": 16.5
             }
           ]
         },
@@ -307,7 +337,7 @@
           "caseType": "Advanced degree or exceptional ability requesting a National Interest Waiver (NIW)",
           "minMonths": 32,
           "maxMonths": 36,
-          "serviceRequestDate": "2023-12-06",
+          "serviceRequestDate": "2023-12-08",
           "history": [
             {
               "period": "2026-04",
@@ -348,6 +378,11 @@
               "period": "2026-11",
               "min": 32,
               "max": 36
+            },
+            {
+              "period": "2026-12",
+              "min": 32,
+              "max": 36
             }
           ]
         },
@@ -355,7 +390,7 @@
           "caseType": "Schedule A Nurses",
           "minMonths": 26.5,
           "maxMonths": 28,
-          "serviceRequestDate": "2024-07-31",
+          "serviceRequestDate": "2024-08-02",
           "history": [
             {
               "period": "2026-04",
@@ -394,6 +429,11 @@
             },
             {
               "period": "2026-11",
+              "min": 26.5,
+              "max": 28
+            },
+            {
+              "period": "2026-12",
               "min": 26.5,
               "max": 28
             }

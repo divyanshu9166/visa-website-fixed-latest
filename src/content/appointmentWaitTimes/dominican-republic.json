@@ -2,7 +2,7 @@
   "country": "Dominican Republic",
   "slug": "dominican-republic",
   "countryCode": "DO",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-02",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
@@ -70,6 +70,10 @@
         },
         {
           "period": "2026-11",
+          "waitTimeB1B2": 4
+        },
+        {
+          "period": "2026-12",
           "waitTimeB1B2": 4
         }
       ]

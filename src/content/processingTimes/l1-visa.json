@@ -19,7 +19,7 @@
           "caseType": "Intracompany transferees and blanket L",
           "minMonths": 5.5,
           "maxMonths": 11,
-          "serviceRequestDate": "2026-01-11",
+          "serviceRequestDate": "2026-01-13",
           "history": [
             {
               "period": "2026-04",
@@ -58,6 +58,11 @@
             },
             {
               "period": "2026-11",
+              "min": 5.5,
+              "max": 11
+            },
+            {
+              "period": "2026-12",
               "min": 5.5,
               "max": 11
             }

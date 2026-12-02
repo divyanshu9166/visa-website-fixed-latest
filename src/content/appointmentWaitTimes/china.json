@@ -2,7 +2,7 @@
   "country": "China",
   "slug": "china",
   "countryCode": "CN",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-02",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
@@ -70,6 +70,10 @@
         },
         {
           "period": "2026-11",
+          "waitTimeB1B2": 1
+        },
+        {
+          "period": "2026-12",
           "waitTimeB1B2": 1
         }
       ]
@@ -139,6 +143,10 @@
         {
           "period": "2026-11",
           "waitTimeB1B2": 36
+        },
+        {
+          "period": "2026-12",
+          "waitTimeB1B2": 36
         }
       ]
     },
@@ -206,6 +214,10 @@
         },
         {
           "period": "2026-11",
+          "waitTimeB1B2": 2
+        },
+        {
+          "period": "2026-12",
           "waitTimeB1B2": 2
         }
       ]

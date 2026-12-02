@@ -19,7 +19,7 @@
           "caseType": "Based on a pending I-485 adjustment application [(c)(9)]",
           "minMonths": 16,
           "maxMonths": 17.5,
-          "serviceRequestDate": "2025-06-22",
+          "serviceRequestDate": "2025-06-24",
           "history": [
             {
               "period": "2026-04",
@@ -60,6 +60,11 @@
               "period": "2026-11",
               "min": 16,
               "max": 17.5
+            },
+            {
+              "period": "2026-12",
+              "min": 16,
+              "max": 17.5
             }
           ]
         }
@@ -74,7 +79,7 @@
           "caseType": "Based on a pending I-485 adjustment application [(c)(9)]",
           "minMonths": 12.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-07-24",
+          "serviceRequestDate": "2025-07-26",
           "history": [
             {
               "period": "2026-04",
@@ -113,6 +118,11 @@
             },
             {
               "period": "2026-11",
+              "min": 12.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-12",
               "min": 12.5,
               "max": 16.5
             }
