@@ -19,7 +19,7 @@
           "caseType": "Change of status to H4 dependents",
           "minMonths": 10.5,
           "maxMonths": 14,
-          "serviceRequestDate": "2025-10-01",
+          "serviceRequestDate": "2025-10-07",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "Change of status to H4 dependent with I-765",
           "minMonths": 7.5,
           "maxMonths": 10,
-          "serviceRequestDate": "2026-02-07",
+          "serviceRequestDate": "2026-02-13",
           "history": [
             {
               "period": "2026-04",
@@ -125,7 +125,7 @@
           "caseType": "Extension of stay for H4 dependents",
           "minMonths": 11,
           "maxMonths": 14,
-          "serviceRequestDate": "2025-10-04",
+          "serviceRequestDate": "2025-10-10",
           "history": [
             {
               "period": "2026-04",
@@ -178,7 +178,7 @@
           "caseType": "Extension of stay for H4 dependents with I-765",
           "minMonths": 6,
           "maxMonths": 9.5,
-          "serviceRequestDate": "2026-02-17",
+          "serviceRequestDate": "2026-02-23",
           "history": [
             {
               "period": "2026-04",

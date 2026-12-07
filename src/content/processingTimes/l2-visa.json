@@ -19,7 +19,7 @@
           "caseType": "Change of status to L dependent",
           "minMonths": 15,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-07-27",
+          "serviceRequestDate": "2025-08-02",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "Extension of stay for L dependents",
           "minMonths": 9,
           "maxMonths": 12.5,
-          "serviceRequestDate": "2025-11-24",
+          "serviceRequestDate": "2025-11-30",
           "history": [
             {
               "period": "2026-04",

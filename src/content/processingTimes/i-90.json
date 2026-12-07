@@ -19,7 +19,7 @@
           "caseType": "Initial issuance or replacement",
           "minMonths": 6.5,
           "maxMonths": 10,
-          "serviceRequestDate": "2026-02-07",
+          "serviceRequestDate": "2026-02-13",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "10-year renewal",
           "minMonths": 10,
           "maxMonths": 13,
-          "serviceRequestDate": "2025-11-12",
+          "serviceRequestDate": "2025-11-18",
           "history": [
             {
               "period": "2026-04",

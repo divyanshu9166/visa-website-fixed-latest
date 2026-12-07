@@ -19,7 +19,7 @@
           "caseType": "Re-entry permit or refugee travel document",
           "minMonths": 16.5,
           "maxMonths": 21,
-          "serviceRequestDate": "2025-03-02",
+          "serviceRequestDate": "2025-03-08",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "Advance parole",
           "minMonths": 16,
           "maxMonths": 20.5,
-          "serviceRequestDate": "2025-03-24",
+          "serviceRequestDate": "2025-03-30",
           "history": [
             {
               "period": "2026-04",
