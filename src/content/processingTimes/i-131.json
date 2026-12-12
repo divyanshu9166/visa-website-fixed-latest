@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for I-131 Advance Parole / Travel Document [2026]",
   "seoDesc": "Check official USCIS processing times for I-131 Advance Parole / Travel Document (Form I-131) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-12-09",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -19,7 +19,7 @@
           "caseType": "Re-entry permit or refugee travel document",
           "minMonths": 16.5,
           "maxMonths": 21,
-          "serviceRequestDate": "2025-03-08",
+          "serviceRequestDate": "2025-03-12",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "Advance parole",
           "minMonths": 16,
           "maxMonths": 20.5,
-          "serviceRequestDate": "2025-03-30",
+          "serviceRequestDate": "2025-04-03",
           "history": [
             {
               "period": "2026-04",

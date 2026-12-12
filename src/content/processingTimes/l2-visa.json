@@ -6,7 +6,7 @@
   "category": "dependent",
   "seoTitle": "Current USCIS Processing Times for L-2 Dependent Visa [2026]",
   "seoDesc": "Check official USCIS processing times for L-2 Dependent Visa (Form I-539) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-12-09",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -19,7 +19,7 @@
           "caseType": "Change of status to L dependent",
           "minMonths": 15,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-02",
+          "serviceRequestDate": "2025-08-06",
           "history": [
             {
               "period": "2026-04",
@@ -72,7 +72,7 @@
           "caseType": "Extension of stay for L dependents",
           "minMonths": 9,
           "maxMonths": 12.5,
-          "serviceRequestDate": "2025-11-30",
+          "serviceRequestDate": "2025-12-04",
           "history": [
             {
               "period": "2026-04",

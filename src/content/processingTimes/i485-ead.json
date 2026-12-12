@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for EAD for Pending I-485 (c(9)) [2026]",
   "seoDesc": "Check official USCIS processing times for EAD for Pending I-485 (c(9)) (Form I-765) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-12-09",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -19,7 +19,7 @@
           "caseType": "Based on a pending I-485 adjustment application [(c)(9)]",
           "minMonths": 16,
           "maxMonths": 17.5,
-          "serviceRequestDate": "2025-06-30",
+          "serviceRequestDate": "2025-07-04",
           "history": [
             {
               "period": "2026-04",
@@ -79,7 +79,7 @@
           "caseType": "Based on a pending I-485 adjustment application [(c)(9)]",
           "minMonths": 12.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-01",
+          "serviceRequestDate": "2025-08-05",
           "history": [
             {
               "period": "2026-04",
