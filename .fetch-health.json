@@ -3,31 +3,31 @@
     "consecutiveFailures": 0,
     "lastFailed": null,
     "lastError": null,
-    "lastSuccess": "2026-12-13T20:47:32.920Z"
+    "lastSuccess": "2026-12-15T00:01:29.243Z"
   },
   "visaBulletin": {
     "consecutiveFailures": 0,
     "lastFailed": "2026-11-05T13:52:25.692Z",
     "lastError": null,
-    "lastSuccess": "2026-12-13T20:47:32.920Z"
+    "lastSuccess": "2026-12-15T00:01:29.243Z"
   },
   "waitTimes": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 0,
     "lastFailed": "2026-12-13T20:47:32.920Z",
-    "lastError": "HTML table error: HTTP 403 (Forbidden) - WAF_BOT_PROTECTION_BLOCKED (Akamai Bot Manager / Cloudflare WAF block) | Response Body: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no- | Database error: HTTP 403 (Forbidden) - WAF_BOT_PROTECTION_BLOCKED (Akamai Bot Manager / Cloudflare WAF block) | Response Body: <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-",
-    "lastSuccess": "2026-12-12T21:23:17.360Z"
+    "lastError": null,
+    "lastSuccess": "2026-12-15T00:01:29.243Z"
   },
   "uscisQuarterlyStats": {
     "consecutiveFailures": 0,
     "lastFailed": "2026-11-05T13:52:25.692Z",
     "lastError": null,
-    "lastSuccess": "2026-12-13T20:47:32.920Z"
+    "lastSuccess": "2026-12-15T00:01:29.243Z"
   },
   "dosWaitTimes": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 0,
     "lastFailed": "2026-12-13T20:47:32.920Z",
-    "lastError": "Source status is PRESERVED (preservation fallback active)",
-    "lastSuccess": "2026-12-12T21:23:17.360Z"
+    "lastError": null,
+    "lastSuccess": "2026-12-15T00:01:29.243Z"
   },
   "dolLca": {
     "consecutiveFailures": 0,
