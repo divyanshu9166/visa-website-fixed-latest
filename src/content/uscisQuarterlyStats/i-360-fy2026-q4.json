@@ -1,0 +1,30 @@
+{
+  "formType": "I-360",
+  "formName": "Petition for Amerasian, Widow(er), or Special Immigrant",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 21441,
+  "approved": 14013,
+  "denied": 2493,
+  "completions": 16506,
+  "pending": 316010,
+  "processingTimeMonths": 6.4,
+  "approvalRate": 84.9,
+  "denialRate": 15.1,
+  "subtypes": [
+    {
+      "subtypeName": "Petition for Amerasian, Widow(er), or Special Immigrant",
+      "receipts": 21441,
+      "approved": 14013,
+      "denied": 2493,
+      "completions": 16506,
+      "pending": 316010,
+      "processingTimeMonths": 6.4
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

@@ -1,0 +1,30 @@
+{
+  "formType": "I-5269",
+  "formName": "Immigrant Petition by Alien Investor (Legacy)",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 0,
+  "approved": 23,
+  "denied": 94,
+  "completions": 117,
+  "pending": 850,
+  "processingTimeMonths": 111.3,
+  "approvalRate": 19.7,
+  "denialRate": 80.3,
+  "subtypes": [
+    {
+      "subtypeName": "Immigrant Petition by Alien Investor (Legacy)",
+      "receipts": 0,
+      "approved": 23,
+      "denied": 94,
+      "completions": 117,
+      "pending": 850,
+      "processingTimeMonths": 111.3
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

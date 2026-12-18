@@ -1,0 +1,30 @@
+{
+  "formType": "I-102",
+  "formName": "Application for Replacement/Initial Nonimmigrant Arrival-Departure Document",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 639,
+  "approved": 608,
+  "denied": 361,
+  "completions": 969,
+  "pending": 3492,
+  "processingTimeMonths": 16.8,
+  "approvalRate": 62.7,
+  "denialRate": 37.3,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Replacement/Initial Nonimmigrant Arrival-Departure Document",
+      "receipts": 639,
+      "approved": 608,
+      "denied": 361,
+      "completions": 969,
+      "pending": 3492,
+      "processingTimeMonths": 16.8
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

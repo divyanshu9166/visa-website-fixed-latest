@@ -1,0 +1,75 @@
+{
+  "formType": "I-485",
+  "formName": "Application to Register Permanent Residence or Adjust Status",
+  "category": "Adjustment of Status",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 187327,
+  "approved": 119791,
+  "denied": 23827,
+  "completions": 143618,
+  "pending": 1597753,
+  "processingTimeMonths": 11.5,
+  "approvalRate": 83.4,
+  "denialRate": 16.6,
+  "subtypes": [
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Family)",
+      "receipts": 99121,
+      "approved": 79707,
+      "denied": 17468,
+      "completions": 97175,
+      "pending": 607581,
+      "processingTimeMonths": 8.3
+    },
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Employment)",
+      "receipts": 44961,
+      "approved": 32709,
+      "denied": 3909,
+      "completions": 36618,
+      "pending": 274071,
+      "processingTimeMonths": 7.2
+    },
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Asylum)",
+      "receipts": 16823,
+      "approved": 2267,
+      "denied": 323,
+      "completions": 2590,
+      "pending": 140097,
+      "processingTimeMonths": 27.8
+    },
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Refugee)",
+      "receipts": 8384,
+      "approved": 189,
+      "denied": 69,
+      "completions": 258,
+      "pending": 157518,
+      "processingTimeMonths": 16.1
+    },
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Cuban)",
+      "receipts": 3716,
+      "approved": 1335,
+      "denied": 1211,
+      "completions": 2546,
+      "pending": 341171,
+      "processingTimeMonths": 18.8
+    },
+    {
+      "subtypeName": "Application to Register Permanent Residence or Adjust Status (Other)",
+      "receipts": 14322,
+      "approved": 3584,
+      "denied": 847,
+      "completions": 4431,
+      "pending": 77315,
+      "processingTimeMonths": 11.5
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

@@ -2,7 +2,7 @@
   "country": "Saudi Arabia",
   "slug": "saudi-arabia",
   "countryCode": "SA",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-18",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
@@ -83,8 +83,8 @@
       "waitTimeB1B2": 71,
       "waitTimeStudent": 2,
       "waitTimeOther": 39,
-      "waitTimePetition": 2,
-      "waitTimeCrewTransit": 2,
+      "waitTimePetition": 0,
+      "waitTimeCrewTransit": 0,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [

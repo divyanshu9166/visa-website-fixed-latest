@@ -1,0 +1,30 @@
+{
+  "formType": "N-336",
+  "formName": "Req. for a Hearing on a Decision in Natz. Proceedings (Under Sect. 336 of the INA)",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 1428,
+  "approved": 354,
+  "denied": 490,
+  "completions": 844,
+  "pending": 4649,
+  "processingTimeMonths": 6.8,
+  "approvalRate": 41.9,
+  "denialRate": 58.1,
+  "subtypes": [
+    {
+      "subtypeName": "Req. for a Hearing on a Decision in Natz. Proceedings (Under Sect. 336 of the INA)",
+      "receipts": 1428,
+      "approved": 354,
+      "denied": 490,
+      "completions": 844,
+      "pending": 4649,
+      "processingTimeMonths": 6.8
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

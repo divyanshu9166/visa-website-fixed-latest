@@ -2,13 +2,13 @@
   "country": "Pakistan",
   "slug": "pakistan",
   "countryCode": "PK",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-18",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "Islamabad",
-      "waitTimeB1B2": 8,
+      "waitTimeB1B2": 9,
       "waitTimeStudent": 12,
       "waitTimeOther": 5,
       "waitTimePetition": 2,
@@ -74,14 +74,14 @@
         },
         {
           "period": "2026-12",
-          "waitTimeB1B2": 8
+          "waitTimeB1B2": 9
         }
       ]
     },
     {
       "name": "Karachi",
-      "waitTimeB1B2": 7,
-      "waitTimeStudent": 5,
+      "waitTimeB1B2": 6,
+      "waitTimeStudent": 7,
       "waitTimeOther": 5,
       "waitTimePetition": 1,
       "waitTimeCrewTransit": 0,
@@ -146,7 +146,7 @@
         },
         {
           "period": "2026-12",
-          "waitTimeB1B2": 7
+          "waitTimeB1B2": 6
         }
       ]
     },

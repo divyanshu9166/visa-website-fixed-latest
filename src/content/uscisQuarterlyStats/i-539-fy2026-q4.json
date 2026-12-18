@@ -1,0 +1,30 @@
+{
+  "formType": "I-539",
+  "formName": "Application To Extend/Change Nonimmigrant Status",
+  "category": "Nonimmigrant",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 67472,
+  "approved": 52131,
+  "denied": 9806,
+  "completions": 61937,
+  "pending": 138387,
+  "processingTimeMonths": 5.9,
+  "approvalRate": 84.2,
+  "denialRate": 15.8,
+  "subtypes": [
+    {
+      "subtypeName": "Application To Extend/Change Nonimmigrant Status",
+      "receipts": 67472,
+      "approved": 52131,
+      "denied": 9806,
+      "completions": 61937,
+      "pending": 138387,
+      "processingTimeMonths": 5.9
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.714Z"
+}

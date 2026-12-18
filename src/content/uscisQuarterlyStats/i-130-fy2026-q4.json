@@ -1,0 +1,39 @@
+{
+  "formType": "I-130",
+  "formName": "Petition for Alien Relative",
+  "category": "Family Based",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 172504,
+  "approved": 87118,
+  "denied": 25811,
+  "completions": 112929,
+  "pending": 2483356,
+  "processingTimeMonths": 28.5,
+  "approvalRate": 77.1,
+  "denialRate": 22.9,
+  "subtypes": [
+    {
+      "subtypeName": "Petition for Alien Relative (Immediate Relative)",
+      "receipts": 132586,
+      "approved": 74626,
+      "denied": 15238,
+      "completions": 89864,
+      "pending": 838447,
+      "processingTimeMonths": 9
+    },
+    {
+      "subtypeName": "Petition for Alien Relative (All Other Relative)",
+      "receipts": 39918,
+      "approved": 12492,
+      "denied": 10573,
+      "completions": 23065,
+      "pending": 1644909,
+      "processingTimeMonths": 28.5
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

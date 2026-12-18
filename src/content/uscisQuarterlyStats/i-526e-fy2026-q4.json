@@ -1,0 +1,30 @@
+{
+  "formType": "I-526E",
+  "formName": "Immigrant Petition by Regional Center Investor",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 4316,
+  "approved": 653,
+  "denied": 187,
+  "completions": 840,
+  "pending": 14017,
+  "processingTimeMonths": 17.1,
+  "approvalRate": 77.7,
+  "denialRate": 22.3,
+  "subtypes": [
+    {
+      "subtypeName": "Immigrant Petition by Regional Center Investor",
+      "receipts": 4316,
+      "approved": 653,
+      "denied": 187,
+      "completions": 840,
+      "pending": 14017,
+      "processingTimeMonths": 17.1
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

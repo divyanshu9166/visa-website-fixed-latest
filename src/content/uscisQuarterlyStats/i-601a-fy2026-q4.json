@@ -1,0 +1,30 @@
+{
+  "formType": "I-601A",
+  "formName": "Application for Provisional Unlawful Presence Waiver",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 8479,
+  "approved": 3259,
+  "denied": 404,
+  "completions": 3663,
+  "pending": 82456,
+  "processingTimeMonths": 27.8,
+  "approvalRate": 89,
+  "denialRate": 11,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Provisional Unlawful Presence Waiver",
+      "receipts": 8479,
+      "approved": 3259,
+      "denied": 404,
+      "completions": 3663,
+      "pending": 82456,
+      "processingTimeMonths": 27.8
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

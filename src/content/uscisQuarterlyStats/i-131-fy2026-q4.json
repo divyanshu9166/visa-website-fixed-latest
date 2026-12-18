@@ -1,0 +1,48 @@
+{
+  "formType": "I-131",
+  "formName": "Application for Travel Documents, Parole Documents, and Arrival/Departure Records",
+  "category": "Travel/Parole",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 93592,
+  "approved": 58869,
+  "denied": 115012,
+  "completions": 173881,
+  "pending": 556737,
+  "processingTimeMonths": 16.3,
+  "approvalRate": 33.9,
+  "denialRate": 66.1,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Travel Documents, Parole Documents, and Arrival/Departure Records",
+      "receipts": 24622,
+      "approved": 23747,
+      "denied": 2129,
+      "completions": 25876,
+      "pending": 106621,
+      "processingTimeMonths": 14.8
+    },
+    {
+      "subtypeName": "Application for Advance Parole Document for Aliens Inside the United States",
+      "receipts": 64619,
+      "approved": 34434,
+      "denied": 112401,
+      "completions": 146835,
+      "pending": 418097,
+      "processingTimeMonths": 6.7
+    },
+    {
+      "subtypeName": "Application for Travel Document, Parole Documents, and Arrival/Departure Records (Parole in Place)",
+      "receipts": 4351,
+      "approved": 688,
+      "denied": 482,
+      "completions": 1170,
+      "pending": 32019,
+      "processingTimeMonths": 16.3
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

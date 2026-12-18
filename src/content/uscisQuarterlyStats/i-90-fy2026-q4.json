@@ -1,0 +1,30 @@
+{
+  "formType": "I-90",
+  "formName": "Application to Replace Permanent Resident Card",
+  "category": "Permanent Residence",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 181153,
+  "approved": 468551,
+  "denied": 6877,
+  "completions": 475428,
+  "pending": 216547,
+  "processingTimeMonths": 6,
+  "approvalRate": 98.6,
+  "denialRate": 1.4,
+  "subtypes": [
+    {
+      "subtypeName": "Application to Replace Permanent Resident Card",
+      "receipts": 181153,
+      "approved": 468551,
+      "denied": 6877,
+      "completions": 475428,
+      "pending": 216547,
+      "processingTimeMonths": 6
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

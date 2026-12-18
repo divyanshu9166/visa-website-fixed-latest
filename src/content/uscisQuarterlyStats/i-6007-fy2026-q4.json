@@ -1,0 +1,30 @@
+{
+  "formType": "I-6007",
+  "formName": "Petition to Classify Orphan as an Immediate Relative",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 90,
+  "approved": 74,
+  "denied": 60,
+  "completions": 134,
+  "pending": 541,
+  "processingTimeMonths": 12.4,
+  "approvalRate": 55.2,
+  "denialRate": 44.8,
+  "subtypes": [
+    {
+      "subtypeName": "Petition to Classify Orphan as an Immediate Relative",
+      "receipts": 90,
+      "approved": 74,
+      "denied": 60,
+      "completions": 134,
+      "pending": 541,
+      "processingTimeMonths": 12.4
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

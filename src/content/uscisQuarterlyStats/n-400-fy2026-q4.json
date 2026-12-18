@@ -1,0 +1,39 @@
+{
+  "formType": "N-400",
+  "formName": "Application for Naturalization",
+  "category": "Naturalization",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 159837,
+  "approved": 50483,
+  "denied": 12730,
+  "completions": 63213,
+  "pending": 840575,
+  "processingTimeMonths": 12.1,
+  "approvalRate": 79.9,
+  "denialRate": 20.1,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Naturalization (Military)",
+      "receipts": 4763,
+      "approved": 4322,
+      "denied": 438,
+      "completions": 4760,
+      "pending": 14471,
+      "processingTimeMonths": 4.1
+    },
+    {
+      "subtypeName": "Application for Naturalization",
+      "receipts": 155074,
+      "approved": 46161,
+      "denied": 12292,
+      "completions": 58453,
+      "pending": 826104,
+      "processingTimeMonths": 12.1
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

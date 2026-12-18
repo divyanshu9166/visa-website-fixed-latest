@@ -1,0 +1,30 @@
+{
+  "formType": "I-129F",
+  "formName": "Petition for Alien Fiancé(e)",
+  "category": "Family Based",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 9382,
+  "approved": 4454,
+  "denied": 2197,
+  "completions": 6651,
+  "pending": 39009,
+  "processingTimeMonths": 10.1,
+  "approvalRate": 67,
+  "denialRate": 33,
+  "subtypes": [
+    {
+      "subtypeName": "Petition for Alien Fiancé(e)",
+      "receipts": 9382,
+      "approved": 4454,
+      "denied": 2197,
+      "completions": 6651,
+      "pending": 39009,
+      "processingTimeMonths": 10.1
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.712Z"
+}

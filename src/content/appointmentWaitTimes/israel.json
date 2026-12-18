@@ -2,17 +2,17 @@
   "country": "Israel",
   "slug": "israel",
   "countryCode": "IL",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-18",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "Jerusalem",
-      "waitTimeB1B2": 2,
-      "waitTimeStudent": 6,
+      "waitTimeB1B2": 4,
+      "waitTimeStudent": 1,
       "waitTimeOther": 5,
       "waitTimePetition": 0,
-      "waitTimeCrewTransit": 6,
+      "waitTimeCrewTransit": 1,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -74,7 +74,7 @@
         },
         {
           "period": "2026-12",
-          "waitTimeB1B2": 2
+          "waitTimeB1B2": 4
         }
       ]
     },
@@ -83,7 +83,7 @@
       "waitTimeB1B2": 25,
       "waitTimeStudent": 0,
       "waitTimeOther": 14,
-      "waitTimePetition": 0,
+      "waitTimePetition": 1,
       "waitTimeCrewTransit": 0,
       "hasEmergencyAppointments": false,
       "notes": "",

@@ -2,17 +2,17 @@
   "country": "Canada",
   "slug": "canada",
   "countryCode": "CA",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-18",
   "dataSource": "live",
   "sourceUrl": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
   "consulates": [
     {
       "name": "Toronto",
       "waitTimeB1B2": 23,
-      "waitTimeStudent": 24,
+      "waitTimeStudent": 23,
       "waitTimeOther": 13,
       "waitTimePetition": 2,
-      "waitTimeCrewTransit": 1,
+      "waitTimeCrewTransit": 2,
       "hasEmergencyAppointments": false,
       "notes": "",
       "history": [
@@ -80,10 +80,10 @@
     },
     {
       "name": "Vancouver",
-      "waitTimeB1B2": 15,
-      "waitTimeStudent": 15,
-      "waitTimeOther": 8,
-      "waitTimePetition": 5,
+      "waitTimeB1B2": 10,
+      "waitTimeStudent": 10,
+      "waitTimeOther": 6,
+      "waitTimePetition": 1,
       "waitTimeCrewTransit": 1,
       "hasEmergencyAppointments": false,
       "notes": "",
@@ -146,7 +146,7 @@
         },
         {
           "period": "2026-12",
-          "waitTimeB1B2": 15
+          "waitTimeB1B2": 10
         }
       ]
     },

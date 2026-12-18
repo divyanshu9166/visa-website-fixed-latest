@@ -1,0 +1,30 @@
+{
+  "formType": "I-5891",
+  "formName": "Application for Asylum and for Withholding of Removal",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 17286,
+  "approved": 3658,
+  "denied": 22836,
+  "completions": 52107,
+  "pending": 1360220,
+  "processingTimeMonths": 0,
+  "approvalRate": 7,
+  "denialRate": 43.8,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Asylum and for Withholding of Removal",
+      "receipts": 17286,
+      "approved": 3658,
+      "denied": 22836,
+      "completions": 52107,
+      "pending": 1360220,
+      "processingTimeMonths": 0
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

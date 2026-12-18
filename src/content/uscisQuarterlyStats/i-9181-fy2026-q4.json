@@ -1,0 +1,30 @@
+{
+  "formType": "I-9181",
+  "formName": "Petition for U Nonimmigrant Status",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 13979,
+  "approved": 3671,
+  "denied": 2025,
+  "completions": 5696,
+  "pending": 488940,
+  "processingTimeMonths": 20.3,
+  "approvalRate": 64.4,
+  "denialRate": 35.6,
+  "subtypes": [
+    {
+      "subtypeName": "Petition for U Nonimmigrant Status",
+      "receipts": 13979,
+      "approved": 3671,
+      "denied": 2025,
+      "completions": 5696,
+      "pending": 488940,
+      "processingTimeMonths": 20.3
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}

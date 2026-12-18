@@ -1,0 +1,30 @@
+{
+  "formType": "N-565",
+  "formName": "Application for Replacement Naturalization/Citizenship Document",
+  "category": "General",
+  "fiscalYear": 2026,
+  "quarter": 4,
+  "receipts": 7909,
+  "approved": 11939,
+  "denied": 1377,
+  "completions": 13316,
+  "pending": 25050,
+  "processingTimeMonths": 7.1,
+  "approvalRate": 89.7,
+  "denialRate": 10.3,
+  "subtypes": [
+    {
+      "subtypeName": "Application for Replacement Naturalization/Citizenship Document",
+      "receipts": 7909,
+      "approved": 11939,
+      "denied": 1377,
+      "completions": 13316,
+      "pending": 25050,
+      "processingTimeMonths": 7.1
+    }
+  ],
+  "dataSource": "official-uscis-quarterly-report-fy2026-q4",
+  "reportUrl": "https://www.uscis.gov/sites/default/files/document/data/quarterly_all_forms_fy2026_q4_v1.xlsx",
+  "sourceUrl": "https://www.uscis.gov/tools/reports-and-studies/immigration-and-citizenship-data",
+  "lastUpdated": "2026-12-18T11:50:07.713Z"
+}
