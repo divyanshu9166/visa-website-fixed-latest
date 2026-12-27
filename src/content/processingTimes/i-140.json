@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for I-140 Immigrant Petition [2026]",
   "seoDesc": "Check official USCIS processing times for I-140 Immigrant Petition (Form I-140) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -19,7 +19,7 @@
           "caseType": "Extraordinary ability (E11)",
           "minMonths": 36,
           "maxMonths": 37.5,
-          "serviceRequestDate": "2023-11-10",
+          "serviceRequestDate": "2023-11-13",
           "history": [
             {
               "period": "2026-04",
@@ -70,9 +70,9 @@
         },
         {
           "caseType": "Outstanding professor or researcher (E12)",
-          "minMonths": 15,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-12",
+          "minMonths": 16,
+          "maxMonths": 28,
+          "serviceRequestDate": "2024-09-08",
           "history": [
             {
               "period": "2026-04",
@@ -116,16 +116,16 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 20
+              "min": 16,
+              "max": 28
             }
           ]
         },
         {
           "caseType": "Multinational executive or manager (E13)",
-          "minMonths": 29.5,
-          "maxMonths": 31,
-          "serviceRequestDate": "2024-05-13",
+          "minMonths": 30,
+          "maxMonths": 32,
+          "serviceRequestDate": "2024-05-11",
           "history": [
             {
               "period": "2026-04",
@@ -169,16 +169,16 @@
             },
             {
               "period": "2026-12",
-              "min": 29.5,
-              "max": 31
+              "min": 30,
+              "max": 32
             }
           ]
         },
         {
           "caseType": "Advanced degree or exceptional ability (E21)",
-          "minMonths": 3.5,
-          "maxMonths": 7,
-          "serviceRequestDate": "2026-05-23",
+          "minMonths": 4,
+          "maxMonths": 6.5,
+          "serviceRequestDate": "2026-06-16",
           "history": [
             {
               "period": "2026-04",
@@ -222,16 +222,16 @@
             },
             {
               "period": "2026-12",
-              "min": 3.5,
-              "max": 7
+              "min": 4,
+              "max": 6.5
             }
           ]
         },
         {
           "caseType": "Skilled worker or professional (E31; E32)",
-          "minMonths": 4.5,
+          "minMonths": 5,
           "maxMonths": 8.5,
-          "serviceRequestDate": "2026-04-07",
+          "serviceRequestDate": "2026-04-23",
           "history": [
             {
               "period": "2026-04",
@@ -275,16 +275,16 @@
             },
             {
               "period": "2026-12",
-              "min": 4.5,
+              "min": 5,
               "max": 8.5
             }
           ]
         },
         {
           "caseType": "Unskilled worker (EW3)",
-          "minMonths": 8.5,
+          "minMonths": 7.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-02",
+          "serviceRequestDate": "2025-08-20",
           "history": [
             {
               "period": "2026-04",
@@ -328,16 +328,16 @@
             },
             {
               "period": "2026-12",
-              "min": 8.5,
+              "min": 7.5,
               "max": 16.5
             }
           ]
         },
         {
           "caseType": "Advanced degree or exceptional ability requesting a National Interest Waiver (NIW)",
-          "minMonths": 32,
-          "maxMonths": 36,
-          "serviceRequestDate": "2023-12-18",
+          "minMonths": 32.5,
+          "maxMonths": 37,
+          "serviceRequestDate": "2023-11-30",
           "history": [
             {
               "period": "2026-04",
@@ -381,16 +381,16 @@
             },
             {
               "period": "2026-12",
-              "min": 32,
-              "max": 36
+              "min": 32.5,
+              "max": 37
             }
           ]
         },
         {
           "caseType": "Schedule A Nurses",
-          "minMonths": 26.5,
-          "maxMonths": 28,
-          "serviceRequestDate": "2024-08-12",
+          "minMonths": 27,
+          "maxMonths": 28.5,
+          "serviceRequestDate": "2024-08-18",
           "history": [
             {
               "period": "2026-04",
@@ -434,8 +434,8 @@
             },
             {
               "period": "2026-12",
-              "min": 26.5,
-              "max": 28
+              "min": 27,
+              "max": 28.5
             }
           ]
         }

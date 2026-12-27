@@ -6,7 +6,7 @@
   "category": "citizenship",
   "seoTitle": "Current USCIS Processing Times for N-400 Naturalization [2026]",
   "seoDesc": "Check official USCIS processing times for N-400 Naturalization (Form N-400) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -19,7 +19,7 @@
           "caseType": "Application for Naturalization",
           "minMonths": 13.5,
           "maxMonths": 15.5,
-          "serviceRequestDate": "2025-09-03",
+          "serviceRequestDate": "2025-09-13",
           "history": [
             {
               "period": "2026-04",
@@ -77,9 +77,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-28",
+          "minMonths": 14.5,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-15",
           "history": [
             {
               "period": "2026-04",
@@ -123,8 +123,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 18.5
+              "min": 14.5,
+              "max": 17.5
             }
           ]
         }
@@ -137,9 +137,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 15.5,
-          "serviceRequestDate": "2025-08-29",
+          "minMonths": 13.5,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-18",
           "history": [
             {
               "period": "2026-04",
@@ -183,8 +183,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
-              "max": 15.5
+              "min": 13.5,
+              "max": 17.5
             }
           ]
         }
@@ -197,9 +197,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 18.5,
-          "maxMonths": 24.5,
-          "serviceRequestDate": "2024-12-08",
+          "minMonths": 18,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-16",
           "history": [
             {
               "period": "2026-04",
@@ -243,8 +243,8 @@
             },
             {
               "period": "2026-12",
-              "min": 18.5,
-              "max": 24.5
+              "min": 18,
+              "max": 21.5
             }
           ]
         }
@@ -257,9 +257,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 19.5,
-          "serviceRequestDate": "2025-04-29",
+          "minMonths": 17,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-25",
           "history": [
             {
               "period": "2026-04",
@@ -303,8 +303,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 19.5
+              "min": 17,
+              "max": 21.5
             }
           ]
         }
@@ -317,9 +317,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-13",
+          "minMonths": 16.5,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-26",
           "history": [
             {
               "period": "2026-04",
@@ -363,8 +363,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 20
+              "min": 16.5,
+              "max": 21.5
             }
           ]
         }
@@ -377,9 +377,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-06-02",
+          "minMonths": 15,
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-05-09",
           "history": [
             {
               "period": "2026-04",
@@ -423,8 +423,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 18.5
+              "min": 15,
+              "max": 20
             }
           ]
         }
@@ -437,9 +437,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-06-10",
+          "minMonths": 16.5,
+          "maxMonths": 19.5,
+          "serviceRequestDate": "2025-05-12",
           "history": [
             {
               "period": "2026-04",
@@ -483,8 +483,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 18.5
+              "min": 16.5,
+              "max": 19.5
             }
           ]
         }
@@ -497,9 +497,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-17",
+          "minMonths": 16.5,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-09",
           "history": [
             {
               "period": "2026-04",
@@ -543,8 +543,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 18
+              "min": 16.5,
+              "max": 19
             }
           ]
         }
@@ -557,9 +557,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 17.5,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-25",
+          "minMonths": 18.5,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-08",
           "history": [
             {
               "period": "2026-04",
@@ -603,8 +603,8 @@
             },
             {
               "period": "2026-12",
-              "min": 17.5,
-              "max": 20
+              "min": 18.5,
+              "max": 21
             }
           ]
         }
@@ -617,9 +617,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
+          "minMonths": 13.5,
           "maxMonths": 16,
-          "serviceRequestDate": "2025-08-11",
+          "serviceRequestDate": "2025-08-27",
           "history": [
             {
               "period": "2026-04",
@@ -663,7 +663,7 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
+              "min": 13.5,
               "max": 16
             }
           ]
@@ -677,9 +677,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 21.5,
-          "serviceRequestDate": "2025-03-08",
+          "minMonths": 15,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-03-29",
           "history": [
             {
               "period": "2026-04",
@@ -723,8 +723,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 21.5
+              "min": 15,
+              "max": 21
             }
           ]
         }
@@ -738,8 +738,8 @@
         {
           "caseType": "Application for Naturalization",
           "minMonths": 12,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-03",
+          "maxMonths": 17,
+          "serviceRequestDate": "2025-08-01",
           "history": [
             {
               "period": "2026-04",
@@ -784,7 +784,7 @@
             {
               "period": "2026-12",
               "min": 12,
-              "max": 16.5
+              "max": 17
             }
           ]
         }
@@ -797,9 +797,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14,
+          "minMonths": 14.5,
           "maxMonths": 16,
-          "serviceRequestDate": "2025-08-20",
+          "serviceRequestDate": "2025-08-30",
           "history": [
             {
               "period": "2026-04",
@@ -843,7 +843,7 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
+              "min": 14.5,
               "max": 16
             }
           ]
@@ -857,9 +857,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-01",
+          "minMonths": 14.5,
+          "maxMonths": 18.5,
+          "serviceRequestDate": "2025-06-25",
           "history": [
             {
               "period": "2026-04",
@@ -903,8 +903,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 16.5
+              "min": 14.5,
+              "max": 18.5
             }
           ]
         }
@@ -917,9 +917,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-14",
+          "minMonths": 13.5,
+          "maxMonths": 17,
+          "serviceRequestDate": "2025-07-29",
           "history": [
             {
               "period": "2026-04",
@@ -963,8 +963,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 18
+              "min": 13.5,
+              "max": 17
             }
           ]
         }
@@ -977,9 +977,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 19.5,
-          "serviceRequestDate": "2025-05-05",
+          "minMonths": 17,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-11",
           "history": [
             {
               "period": "2026-04",
@@ -1023,8 +1023,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 19.5
+              "min": 17,
+              "max": 21
             }
           ]
         }
@@ -1037,8 +1037,1208 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
+          "minMonths": 14.5,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-23",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 10.5,
+              "max": 14
+            },
+            {
+              "period": "2026-05",
+              "min": 10.5,
+              "max": 14
+            },
+            {
+              "period": "2026-06",
+              "min": 10.5,
+              "max": 14
+            },
+            {
+              "period": "2026-07",
+              "min": 10.5,
+              "max": 14
+            },
+            {
+              "period": "2026-08",
+              "min": 10.5,
+              "max": 14
+            },
+            {
+              "period": "2026-09",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-10",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-11",
+              "min": 12,
+              "max": 16.5
+            },
+            {
+              "period": "2026-12",
+              "min": 14.5,
+              "max": 17.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dallas Field Office, TX",
+      "slug": "dallas-field-office-tx",
+      "code": "DAL",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 15.5,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-20",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 12,
+              "max": 16
+            },
+            {
+              "period": "2026-05",
+              "min": 12,
+              "max": 16
+            },
+            {
+              "period": "2026-06",
+              "min": 12,
+              "max": 16
+            },
+            {
+              "period": "2026-07",
+              "min": 12,
+              "max": 16
+            },
+            {
+              "period": "2026-08",
+              "min": 12,
+              "max": 16
+            },
+            {
+              "period": "2026-09",
+              "min": 13,
+              "max": 16.5
+            },
+            {
+              "period": "2026-10",
+              "min": 13,
+              "max": 16.5
+            },
+            {
+              "period": "2026-11",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-12",
+              "min": 15.5,
+              "max": 17.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Denver Field Office, CO",
+      "slug": "denver-field-office-co",
+      "code": "DEN",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 17,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-03-30",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 13,
+              "max": 17
+            },
+            {
+              "period": "2026-05",
+              "min": 13,
+              "max": 17
+            },
+            {
+              "period": "2026-06",
+              "min": 13,
+              "max": 17
+            },
+            {
+              "period": "2026-07",
+              "min": 13,
+              "max": 17
+            },
+            {
+              "period": "2026-08",
+              "min": 13,
+              "max": 17
+            },
+            {
+              "period": "2026-09",
+              "min": 14,
+              "max": 18
+            },
+            {
+              "period": "2026-10",
+              "min": 14,
+              "max": 18
+            },
+            {
+              "period": "2026-11",
+              "min": 16,
+              "max": 20.5
+            },
+            {
+              "period": "2026-12",
+              "min": 17,
+              "max": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Detroit Field Office, MI",
+      "slug": "detroit-field-office-mi",
+      "code": "DET",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 16,
+          "maxMonths": 22.5,
+          "serviceRequestDate": "2025-02-20",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 12,
+              "max": 15
+            },
+            {
+              "period": "2026-05",
+              "min": 12,
+              "max": 15
+            },
+            {
+              "period": "2026-06",
+              "min": 12,
+              "max": 15
+            },
+            {
+              "period": "2026-07",
+              "min": 12,
+              "max": 15
+            },
+            {
+              "period": "2026-08",
+              "min": 12,
+              "max": 15
+            },
+            {
+              "period": "2026-09",
+              "min": 13,
+              "max": 16.5
+            },
+            {
+              "period": "2026-10",
+              "min": 13,
+              "max": 16.5
+            },
+            {
+              "period": "2026-11",
+              "min": 15,
+              "max": 20
+            },
+            {
+              "period": "2026-12",
+              "min": 16,
+              "max": 22.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Des Moines Field Office, IA",
+      "slug": "des-moines-field-office-ia",
+      "code": "DSM",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 16.5,
+          "maxMonths": 18,
+          "serviceRequestDate": "2025-06-27",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-05",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-06",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-07",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-08",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-09",
+              "min": 13.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-10",
+              "min": 13.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-11",
+              "min": 15.5,
+              "max": 17.5
+            },
+            {
+              "period": "2026-12",
+              "min": 16.5,
+              "max": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "El Paso Field Office, TX",
+      "slug": "el-paso-field-office-tx",
+      "code": "ELP",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 13,
+          "maxMonths": 16,
+          "serviceRequestDate": "2025-09-06",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-05",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-06",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-07",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-08",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-09",
+              "min": 13,
+              "max": 15
+            },
+            {
+              "period": "2026-10",
+              "min": 13,
+              "max": 15
+            },
+            {
+              "period": "2026-11",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-12",
+              "min": 13,
+              "max": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fresno Field Office, CA",
+      "slug": "fresno-field-office-ca",
+      "code": "FRE",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 18.5,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-01",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-05",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-06",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-07",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-08",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-09",
+              "min": 15.5,
+              "max": 19.5
+            },
+            {
+              "period": "2026-10",
+              "min": 15.5,
+              "max": 19.5
+            },
+            {
+              "period": "2026-11",
+              "min": 17,
+              "max": 21
+            },
+            {
+              "period": "2026-12",
+              "min": 18.5,
+              "max": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fort Smith Field Office, AR",
+      "slug": "fort-smith-field-office-ar",
+      "code": "FSA",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 13,
+          "maxMonths": 15.5,
+          "serviceRequestDate": "2025-09-13",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 10,
+              "max": 12
+            },
+            {
+              "period": "2026-05",
+              "min": 10,
+              "max": 12
+            },
+            {
+              "period": "2026-06",
+              "min": 10,
+              "max": 12
+            },
+            {
+              "period": "2026-07",
+              "min": 10,
+              "max": 12
+            },
+            {
+              "period": "2026-08",
+              "min": 10,
+              "max": 12
+            },
+            {
+              "period": "2026-09",
+              "min": 11,
+              "max": 13
+            },
+            {
+              "period": "2026-10",
+              "min": 11,
+              "max": 13
+            },
+            {
+              "period": "2026-11",
+              "min": 13,
+              "max": 15
+            },
+            {
+              "period": "2026-12",
+              "min": 13,
+              "max": 15.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grand Rapids Field Office, MI",
+      "slug": "grand-rapids-field-office-mi",
+      "code": "GRR",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 12.5,
+          "maxMonths": 15.5,
+          "serviceRequestDate": "2025-09-23",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-05",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-06",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-07",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-08",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-09",
+              "min": 10,
+              "max": 13.5
+            },
+            {
+              "period": "2026-10",
+              "min": 10,
+              "max": 13.5
+            },
+            {
+              "period": "2026-11",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-12",
+              "min": 12.5,
+              "max": 15.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hartford Field Office, CT",
+      "slug": "hartford-field-office-ct",
+      "code": "HAR",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 15,
+          "maxMonths": 18.5,
+          "serviceRequestDate": "2025-06-24",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 10.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-05",
+              "min": 10.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-06",
+              "min": 10.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-07",
+              "min": 10.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-08",
+              "min": 10.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-09",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-10",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-11",
+              "min": 14,
+              "max": 17
+            },
+            {
+              "period": "2026-12",
+              "min": 15,
+              "max": 18.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Helena Field Office, MT",
+      "slug": "helena-field-office-mt",
+      "code": "HEL",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
           "minMonths": 13.5,
+          "maxMonths": 14.5,
+          "serviceRequestDate": "2025-10-20",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 9.5,
+              "max": 11
+            },
+            {
+              "period": "2026-05",
+              "min": 9.5,
+              "max": 11
+            },
+            {
+              "period": "2026-06",
+              "min": 9.5,
+              "max": 11
+            },
+            {
+              "period": "2026-07",
+              "min": 9.5,
+              "max": 11
+            },
+            {
+              "period": "2026-08",
+              "min": 9.5,
+              "max": 11
+            },
+            {
+              "period": "2026-09",
+              "min": 9.5,
+              "max": 11.5
+            },
+            {
+              "period": "2026-10",
+              "min": 9.5,
+              "max": 11.5
+            },
+            {
+              "period": "2026-11",
+              "min": 13,
+              "max": 14
+            },
+            {
+              "period": "2026-12",
+              "min": 13.5,
+              "max": 14.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Honolulu Field Office, HI",
+      "slug": "honolulu-field-office-hi",
+      "code": "HHW",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 16.5,
+          "maxMonths": 27,
+          "serviceRequestDate": "2024-09-28",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-05",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-06",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-07",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-08",
+              "min": 11.5,
+              "max": 15
+            },
+            {
+              "period": "2026-09",
+              "min": 12.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-10",
+              "min": 12.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-11",
+              "min": 15,
+              "max": 23
+            },
+            {
+              "period": "2026-12",
+              "min": 16.5,
+              "max": 27
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hialeah Field Office, FL",
+      "slug": "hialeah-field-office-fl",
+      "code": "HIA",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 13,
+          "maxMonths": 15,
+          "serviceRequestDate": "2025-10-08",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 8,
+              "max": 10.5
+            },
+            {
+              "period": "2026-05",
+              "min": 8,
+              "max": 10.5
+            },
+            {
+              "period": "2026-06",
+              "min": 8,
+              "max": 10.5
+            },
+            {
+              "period": "2026-07",
+              "min": 8,
+              "max": 10.5
+            },
+            {
+              "period": "2026-08",
+              "min": 8,
+              "max": 10.5
+            },
+            {
+              "period": "2026-09",
+              "min": 9.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-10",
+              "min": 9.5,
+              "max": 12.5
+            },
+            {
+              "period": "2026-11",
+              "min": 12.5,
+              "max": 14
+            },
+            {
+              "period": "2026-12",
+              "min": 13,
+              "max": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Harlingen Field Office, TX",
+      "slug": "harlingen-field-office-tx",
+      "code": "HLG",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 14,
+          "maxMonths": 16,
+          "serviceRequestDate": "2025-08-28",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "period": "2026-05",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "period": "2026-06",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "period": "2026-07",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "period": "2026-08",
+              "min": 11,
+              "max": 16
+            },
+            {
+              "period": "2026-09",
+              "min": 11.5,
+              "max": 16
+            },
+            {
+              "period": "2026-10",
+              "min": 11.5,
+              "max": 16
+            },
+            {
+              "period": "2026-11",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-12",
+              "min": 14,
+              "max": 16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Houston Field Office, TX",
+      "slug": "houston-field-office-tx",
+      "code": "HOU",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 13,
           "maxMonths": 16.5,
+          "serviceRequestDate": "2025-08-20",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-05",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-06",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-07",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-08",
+              "min": 11.5,
+              "max": 14
+            },
+            {
+              "period": "2026-09",
+              "min": 12,
+              "max": 14
+            },
+            {
+              "period": "2026-10",
+              "min": 12,
+              "max": 14
+            },
+            {
+              "period": "2026-11",
+              "min": 12.5,
+              "max": 16
+            },
+            {
+              "period": "2026-12",
+              "min": 13,
+              "max": 16.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Imperial Field Office, CA",
+      "slug": "imperial-field-office-ca",
+      "code": "IMP",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 18,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-25",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 13.5,
+              "max": 16
+            },
+            {
+              "period": "2026-05",
+              "min": 13.5,
+              "max": 16
+            },
+            {
+              "period": "2026-06",
+              "min": 13.5,
+              "max": 16
+            },
+            {
+              "period": "2026-07",
+              "min": 13.5,
+              "max": 16
+            },
+            {
+              "period": "2026-08",
+              "min": 13.5,
+              "max": 16
+            },
+            {
+              "period": "2026-09",
+              "min": 14.5,
+              "max": 18
+            },
+            {
+              "period": "2026-10",
+              "min": 14.5,
+              "max": 18
+            },
+            {
+              "period": "2026-11",
+              "min": 15.5,
+              "max": 18.5
+            },
+            {
+              "period": "2026-12",
+              "min": 18,
+              "max": 21.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indianapolis Field Office, IN",
+      "slug": "indianapolis-field-office-in",
+      "code": "INP",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 18.5,
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-04-28",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-05",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-06",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-07",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-08",
+              "min": 13,
+              "max": 15.5
+            },
+            {
+              "period": "2026-09",
+              "min": 14,
+              "max": 16.5
+            },
+            {
+              "period": "2026-10",
+              "min": 14,
+              "max": 16.5
+            },
+            {
+              "period": "2026-11",
+              "min": 17,
+              "max": 19
+            },
+            {
+              "period": "2026-12",
+              "min": 18.5,
+              "max": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jacksonville Field Office, FL",
+      "slug": "jacksonville-field-office-fl",
+      "code": "JAC",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 18,
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-04-29",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-05",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-06",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-07",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-08",
+              "min": 14.5,
+              "max": 16.5
+            },
+            {
+              "period": "2026-09",
+              "min": 15,
+              "max": 18
+            },
+            {
+              "period": "2026-10",
+              "min": 15,
+              "max": 18
+            },
+            {
+              "period": "2026-11",
+              "min": 17,
+              "max": 20
+            },
+            {
+              "period": "2026-12",
+              "min": 18,
+              "max": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kansas City Field Office, MO",
+      "slug": "kansas-city-field-office-mo",
+      "code": "KAN",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 15,
+          "maxMonths": 16.5,
+          "serviceRequestDate": "2025-08-14",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-05",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-06",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-07",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-08",
+              "min": 12,
+              "max": 13.5
+            },
+            {
+              "period": "2026-09",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-10",
+              "min": 12.5,
+              "max": 15
+            },
+            {
+              "period": "2026-11",
+              "min": 14,
+              "max": 16.5
+            },
+            {
+              "period": "2026-12",
+              "min": 15,
+              "max": 16.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kendall Field Office, FL",
+      "slug": "kendall-field-office-fl",
+      "code": "KND",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 15,
+          "maxMonths": 18,
+          "serviceRequestDate": "2025-07-03",
+          "history": [
+            {
+              "period": "2026-04",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-05",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-06",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-07",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-08",
+              "min": 9,
+              "max": 12
+            },
+            {
+              "period": "2026-09",
+              "min": 10,
+              "max": 13.5
+            },
+            {
+              "period": "2026-10",
+              "min": 10,
+              "max": 13.5
+            },
+            {
+              "period": "2026-11",
+              "min": 13,
+              "max": 16.5
+            },
+            {
+              "period": "2026-12",
+              "min": 15,
+              "max": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles County Field Office, CA",
+      "slug": "los-angeles-county-field-office-ca",
+      "code": "LAC",
+      "cases": [
+        {
+          "caseType": "Application for Naturalization",
+          "minMonths": 14,
+          "maxMonths": 17,
           "serviceRequestDate": "2025-08-09",
           "history": [
             {
@@ -1068,1206 +2268,6 @@
             },
             {
               "period": "2026-09",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-10",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-11",
-              "min": 12,
-              "max": 16.5
-            },
-            {
-              "period": "2026-12",
-              "min": 13.5,
-              "max": 16.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Dallas Field Office, TX",
-      "slug": "dallas-field-office-tx",
-      "code": "DAL",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-01",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 12,
-              "max": 16
-            },
-            {
-              "period": "2026-05",
-              "min": 12,
-              "max": 16
-            },
-            {
-              "period": "2026-06",
-              "min": 12,
-              "max": 16
-            },
-            {
-              "period": "2026-07",
-              "min": 12,
-              "max": 16
-            },
-            {
-              "period": "2026-08",
-              "min": 12,
-              "max": 16
-            },
-            {
-              "period": "2026-09",
-              "min": 13,
-              "max": 16.5
-            },
-            {
-              "period": "2026-10",
-              "min": 13,
-              "max": 16.5
-            },
-            {
-              "period": "2026-11",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-12",
-              "min": 14.5,
-              "max": 16.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Denver Field Office, CO",
-      "slug": "denver-field-office-co",
-      "code": "DEN",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 16,
-          "maxMonths": 20.5,
-          "serviceRequestDate": "2025-04-06",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 13,
-              "max": 17
-            },
-            {
-              "period": "2026-05",
-              "min": 13,
-              "max": 17
-            },
-            {
-              "period": "2026-06",
-              "min": 13,
-              "max": 17
-            },
-            {
-              "period": "2026-07",
-              "min": 13,
-              "max": 17
-            },
-            {
-              "period": "2026-08",
-              "min": 13,
-              "max": 17
-            },
-            {
-              "period": "2026-09",
-              "min": 14,
-              "max": 18
-            },
-            {
-              "period": "2026-10",
-              "min": 14,
-              "max": 18
-            },
-            {
-              "period": "2026-11",
-              "min": 16,
-              "max": 20.5
-            },
-            {
-              "period": "2026-12",
-              "min": 16,
-              "max": 20.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Detroit Field Office, MI",
-      "slug": "detroit-field-office-mi",
-      "code": "DET",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-19",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 12,
-              "max": 15
-            },
-            {
-              "period": "2026-05",
-              "min": 12,
-              "max": 15
-            },
-            {
-              "period": "2026-06",
-              "min": 12,
-              "max": 15
-            },
-            {
-              "period": "2026-07",
-              "min": 12,
-              "max": 15
-            },
-            {
-              "period": "2026-08",
-              "min": 12,
-              "max": 15
-            },
-            {
-              "period": "2026-09",
-              "min": 13,
-              "max": 16.5
-            },
-            {
-              "period": "2026-10",
-              "min": 13,
-              "max": 16.5
-            },
-            {
-              "period": "2026-11",
-              "min": 15,
-              "max": 20
-            },
-            {
-              "period": "2026-12",
-              "min": 15,
-              "max": 20
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Des Moines Field Office, IA",
-      "slug": "des-moines-field-office-ia",
-      "code": "DSM",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 17.5,
-          "serviceRequestDate": "2025-06-28",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-05",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-06",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-07",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-08",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-09",
-              "min": 13.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-10",
-              "min": 13.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-11",
-              "min": 15.5,
-              "max": 17.5
-            },
-            {
-              "period": "2026-12",
-              "min": 15.5,
-              "max": 17.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "El Paso Field Office, TX",
-      "slug": "el-paso-field-office-tx",
-      "code": "ELP",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 15.5,
-          "serviceRequestDate": "2025-09-08",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-05",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-06",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-07",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-08",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-09",
-              "min": 13,
-              "max": 15
-            },
-            {
-              "period": "2026-10",
-              "min": 13,
-              "max": 15
-            },
-            {
-              "period": "2026-11",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-12",
-              "min": 13,
-              "max": 15.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Fresno Field Office, CA",
-      "slug": "fresno-field-office-ca",
-      "code": "FRE",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 17,
-          "maxMonths": 21,
-          "serviceRequestDate": "2025-03-24",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-05",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-06",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-07",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-08",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-09",
-              "min": 15.5,
-              "max": 19.5
-            },
-            {
-              "period": "2026-10",
-              "min": 15.5,
-              "max": 19.5
-            },
-            {
-              "period": "2026-11",
-              "min": 17,
-              "max": 21
-            },
-            {
-              "period": "2026-12",
-              "min": 17,
-              "max": 21
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Fort Smith Field Office, AR",
-      "slug": "fort-smith-field-office-ar",
-      "code": "FSA",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 15,
-          "serviceRequestDate": "2025-09-12",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 10,
-              "max": 12
-            },
-            {
-              "period": "2026-05",
-              "min": 10,
-              "max": 12
-            },
-            {
-              "period": "2026-06",
-              "min": 10,
-              "max": 12
-            },
-            {
-              "period": "2026-07",
-              "min": 10,
-              "max": 12
-            },
-            {
-              "period": "2026-08",
-              "min": 10,
-              "max": 12
-            },
-            {
-              "period": "2026-09",
-              "min": 11,
-              "max": 13
-            },
-            {
-              "period": "2026-10",
-              "min": 11,
-              "max": 13
-            },
-            {
-              "period": "2026-11",
-              "min": 13,
-              "max": 15
-            },
-            {
-              "period": "2026-12",
-              "min": 13,
-              "max": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Grand Rapids Field Office, MI",
-      "slug": "grand-rapids-field-office-mi",
-      "code": "GRR",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 12,
-          "maxMonths": 13.5,
-          "serviceRequestDate": "2025-10-31",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-05",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-06",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-07",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-08",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-09",
-              "min": 10,
-              "max": 13.5
-            },
-            {
-              "period": "2026-10",
-              "min": 10,
-              "max": 13.5
-            },
-            {
-              "period": "2026-11",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-12",
-              "min": 12,
-              "max": 13.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Hartford Field Office, CT",
-      "slug": "hartford-field-office-ct",
-      "code": "HAR",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 17,
-          "serviceRequestDate": "2025-07-25",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 10.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-05",
-              "min": 10.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-06",
-              "min": 10.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-07",
-              "min": 10.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-08",
-              "min": 10.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-09",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-10",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-11",
-              "min": 14,
-              "max": 17
-            },
-            {
-              "period": "2026-12",
-              "min": 14,
-              "max": 17
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Helena Field Office, MT",
-      "slug": "helena-field-office-mt",
-      "code": "HEL",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 14,
-          "serviceRequestDate": "2025-10-12",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 9.5,
-              "max": 11
-            },
-            {
-              "period": "2026-05",
-              "min": 9.5,
-              "max": 11
-            },
-            {
-              "period": "2026-06",
-              "min": 9.5,
-              "max": 11
-            },
-            {
-              "period": "2026-07",
-              "min": 9.5,
-              "max": 11
-            },
-            {
-              "period": "2026-08",
-              "min": 9.5,
-              "max": 11
-            },
-            {
-              "period": "2026-09",
-              "min": 9.5,
-              "max": 11.5
-            },
-            {
-              "period": "2026-10",
-              "min": 9.5,
-              "max": 11.5
-            },
-            {
-              "period": "2026-11",
-              "min": 13,
-              "max": 14
-            },
-            {
-              "period": "2026-12",
-              "min": 13,
-              "max": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Honolulu Field Office, HI",
-      "slug": "honolulu-field-office-hi",
-      "code": "HHW",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 23,
-          "serviceRequestDate": "2025-01-11",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-05",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-06",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-07",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-08",
-              "min": 11.5,
-              "max": 15
-            },
-            {
-              "period": "2026-09",
-              "min": 12.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-10",
-              "min": 12.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-11",
-              "min": 15,
-              "max": 23
-            },
-            {
-              "period": "2026-12",
-              "min": 15,
-              "max": 23
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Hialeah Field Office, FL",
-      "slug": "hialeah-field-office-fl",
-      "code": "HIA",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 14,
-          "serviceRequestDate": "2025-10-12",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 8,
-              "max": 10.5
-            },
-            {
-              "period": "2026-05",
-              "min": 8,
-              "max": 10.5
-            },
-            {
-              "period": "2026-06",
-              "min": 8,
-              "max": 10.5
-            },
-            {
-              "period": "2026-07",
-              "min": 8,
-              "max": 10.5
-            },
-            {
-              "period": "2026-08",
-              "min": 8,
-              "max": 10.5
-            },
-            {
-              "period": "2026-09",
-              "min": 9.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-10",
-              "min": 9.5,
-              "max": 12.5
-            },
-            {
-              "period": "2026-11",
-              "min": 12.5,
-              "max": 14
-            },
-            {
-              "period": "2026-12",
-              "min": 12.5,
-              "max": 14
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Harlingen Field Office, TX",
-      "slug": "harlingen-field-office-tx",
-      "code": "HLG",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 15,
-          "serviceRequestDate": "2025-09-16",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 11,
-              "max": 16
-            },
-            {
-              "period": "2026-05",
-              "min": 11,
-              "max": 16
-            },
-            {
-              "period": "2026-06",
-              "min": 11,
-              "max": 16
-            },
-            {
-              "period": "2026-07",
-              "min": 11,
-              "max": 16
-            },
-            {
-              "period": "2026-08",
-              "min": 11,
-              "max": 16
-            },
-            {
-              "period": "2026-09",
-              "min": 11.5,
-              "max": 16
-            },
-            {
-              "period": "2026-10",
-              "min": 11.5,
-              "max": 16
-            },
-            {
-              "period": "2026-11",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-12",
-              "min": 12.5,
-              "max": 15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Houston Field Office, TX",
-      "slug": "houston-field-office-tx",
-      "code": "HOU",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 16,
-          "serviceRequestDate": "2025-08-20",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-05",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-06",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-07",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-08",
-              "min": 11.5,
-              "max": 14
-            },
-            {
-              "period": "2026-09",
-              "min": 12,
-              "max": 14
-            },
-            {
-              "period": "2026-10",
-              "min": 12,
-              "max": 14
-            },
-            {
-              "period": "2026-11",
-              "min": 12.5,
-              "max": 16
-            },
-            {
-              "period": "2026-12",
-              "min": 12.5,
-              "max": 16
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Imperial Field Office, CA",
-      "slug": "imperial-field-office-ca",
-      "code": "IMP",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-28",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 13.5,
-              "max": 16
-            },
-            {
-              "period": "2026-05",
-              "min": 13.5,
-              "max": 16
-            },
-            {
-              "period": "2026-06",
-              "min": 13.5,
-              "max": 16
-            },
-            {
-              "period": "2026-07",
-              "min": 13.5,
-              "max": 16
-            },
-            {
-              "period": "2026-08",
-              "min": 13.5,
-              "max": 16
-            },
-            {
-              "period": "2026-09",
-              "min": 14.5,
-              "max": 18
-            },
-            {
-              "period": "2026-10",
-              "min": 14.5,
-              "max": 18
-            },
-            {
-              "period": "2026-11",
-              "min": 15.5,
-              "max": 18.5
-            },
-            {
-              "period": "2026-12",
-              "min": 15.5,
-              "max": 18.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Indianapolis Field Office, IN",
-      "slug": "indianapolis-field-office-in",
-      "code": "INP",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 17,
-          "maxMonths": 19,
-          "serviceRequestDate": "2025-05-16",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-05",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-06",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-07",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-08",
-              "min": 13,
-              "max": 15.5
-            },
-            {
-              "period": "2026-09",
-              "min": 14,
-              "max": 16.5
-            },
-            {
-              "period": "2026-10",
-              "min": 14,
-              "max": 16.5
-            },
-            {
-              "period": "2026-11",
-              "min": 17,
-              "max": 19
-            },
-            {
-              "period": "2026-12",
-              "min": 17,
-              "max": 19
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Jacksonville Field Office, FL",
-      "slug": "jacksonville-field-office-fl",
-      "code": "JAC",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 17,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-21",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-05",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-06",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-07",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-08",
-              "min": 14.5,
-              "max": 16.5
-            },
-            {
-              "period": "2026-09",
-              "min": 15,
-              "max": 18
-            },
-            {
-              "period": "2026-10",
-              "min": 15,
-              "max": 18
-            },
-            {
-              "period": "2026-11",
-              "min": 17,
-              "max": 20
-            },
-            {
-              "period": "2026-12",
-              "min": 17,
-              "max": 20
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Kansas City Field Office, MO",
-      "slug": "kansas-city-field-office-mo",
-      "code": "KAN",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-10",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-05",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-06",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-07",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-08",
-              "min": 12,
-              "max": 13.5
-            },
-            {
-              "period": "2026-09",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-10",
-              "min": 12.5,
-              "max": 15
-            },
-            {
-              "period": "2026-11",
-              "min": 14,
-              "max": 16.5
-            },
-            {
-              "period": "2026-12",
-              "min": 14,
-              "max": 16.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Kendall Field Office, FL",
-      "slug": "kendall-field-office-fl",
-      "code": "KND",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-07",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-05",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-06",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-07",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-08",
-              "min": 9,
-              "max": 12
-            },
-            {
-              "period": "2026-09",
-              "min": 10,
-              "max": 13.5
-            },
-            {
-              "period": "2026-10",
-              "min": 10,
-              "max": 13.5
-            },
-            {
-              "period": "2026-11",
-              "min": 13,
-              "max": 16.5
-            },
-            {
-              "period": "2026-12",
-              "min": 13,
-              "max": 16.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Los Angeles County Field Office, CA",
-      "slug": "los-angeles-county-field-office-ca",
-      "code": "LAC",
-      "cases": [
-        {
-          "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 17.5,
-          "serviceRequestDate": "2025-07-10",
-          "history": [
-            {
-              "period": "2026-04",
-              "min": 10.5,
-              "max": 14
-            },
-            {
-              "period": "2026-05",
-              "min": 10.5,
-              "max": 14
-            },
-            {
-              "period": "2026-06",
-              "min": 10.5,
-              "max": 14
-            },
-            {
-              "period": "2026-07",
-              "min": 10.5,
-              "max": 14
-            },
-            {
-              "period": "2026-08",
-              "min": 10.5,
-              "max": 14
-            },
-            {
-              "period": "2026-09",
               "min": 10.5,
               "max": 14
             },
@@ -2283,8 +2283,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 17.5
+              "min": 14,
+              "max": 17
             }
           ]
         }
@@ -2297,9 +2297,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 20,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-01-26",
+          "minMonths": 20.5,
+          "maxMonths": 23,
+          "serviceRequestDate": "2025-01-30",
           "history": [
             {
               "period": "2026-04",
@@ -2343,8 +2343,8 @@
             },
             {
               "period": "2026-12",
-              "min": 20,
-              "max": 22.5
+              "min": 20.5,
+              "max": 23
             }
           ]
         }
@@ -2357,9 +2357,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 21,
-          "serviceRequestDate": "2025-03-26",
+          "minMonths": 16,
+          "maxMonths": 23.5,
+          "serviceRequestDate": "2025-01-25",
           "history": [
             {
               "period": "2026-04",
@@ -2403,8 +2403,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 21
+              "min": 16,
+              "max": 23.5
             }
           ]
         }
@@ -2417,9 +2417,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 27.5,
-          "serviceRequestDate": "2024-08-29",
+          "minMonths": 15.5,
+          "maxMonths": 26.5,
+          "serviceRequestDate": "2024-10-11",
           "history": [
             {
               "period": "2026-04",
@@ -2463,8 +2463,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 27.5
+              "min": 15.5,
+              "max": 26.5
             }
           ]
         }
@@ -2477,9 +2477,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-22",
+          "minMonths": 16,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-05-29",
           "history": [
             {
               "period": "2026-04",
@@ -2523,8 +2523,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 18
+              "min": 16,
+              "max": 19
             }
           ]
         }
@@ -2537,9 +2537,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-18",
+          "minMonths": 17,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-26",
           "history": [
             {
               "period": "2026-04",
@@ -2583,8 +2583,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 20
+              "min": 17,
+              "max": 21.5
             }
           ]
         }
@@ -2597,9 +2597,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-10",
+          "minMonths": 13.5,
+          "maxMonths": 17,
+          "serviceRequestDate": "2025-08-08",
           "history": [
             {
               "period": "2026-04",
@@ -2643,8 +2643,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12,
-              "max": 16.5
+              "min": 13.5,
+              "max": 17
             }
           ]
         }
@@ -2657,9 +2657,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 17.5,
-          "serviceRequestDate": "2025-06-28",
+          "minMonths": 15,
+          "maxMonths": 19.5,
+          "serviceRequestDate": "2025-05-17",
           "history": [
             {
               "period": "2026-04",
@@ -2703,8 +2703,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 17.5
+              "min": 15,
+              "max": 19.5
             }
           ]
         }
@@ -2717,9 +2717,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 11,
-          "maxMonths": 14.5,
-          "serviceRequestDate": "2025-10-02",
+          "minMonths": 12,
+          "maxMonths": 15,
+          "serviceRequestDate": "2025-10-06",
           "history": [
             {
               "period": "2026-04",
@@ -2763,8 +2763,8 @@
             },
             {
               "period": "2026-12",
-              "min": 11,
-              "max": 14.5
+              "min": 12,
+              "max": 15
             }
           ]
         }
@@ -2777,9 +2777,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-25",
+          "minMonths": 14,
+          "maxMonths": 18.5,
+          "serviceRequestDate": "2025-06-21",
           "history": [
             {
               "period": "2026-04",
@@ -2823,8 +2823,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 18
+              "min": 14,
+              "max": 18.5
             }
           ]
         }
@@ -2837,9 +2837,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-24",
+          "minMonths": 16,
+          "maxMonths": 20.5,
+          "serviceRequestDate": "2025-04-15",
           "history": [
             {
               "period": "2026-04",
@@ -2883,8 +2883,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 20
+              "min": 16,
+              "max": 20.5
             }
           ]
         }
@@ -2897,9 +2897,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12,
-          "maxMonths": 15.5,
-          "serviceRequestDate": "2025-09-01",
+          "minMonths": 13.5,
+          "maxMonths": 16.5,
+          "serviceRequestDate": "2025-08-19",
           "history": [
             {
               "period": "2026-04",
@@ -2943,8 +2943,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12,
-              "max": 15.5
+              "min": 13.5,
+              "max": 16.5
             }
           ]
         }
@@ -2957,9 +2957,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-29",
+          "minMonths": 15,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-05",
           "history": [
             {
               "period": "2026-04",
@@ -3003,8 +3003,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 18.5
+              "min": 15,
+              "max": 19
             }
           ]
         }
@@ -3017,9 +3017,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 11.5,
-          "maxMonths": 14,
-          "serviceRequestDate": "2025-10-15",
+          "minMonths": 13,
+          "maxMonths": 15,
+          "serviceRequestDate": "2025-09-27",
           "history": [
             {
               "period": "2026-04",
@@ -3063,8 +3063,8 @@
             },
             {
               "period": "2026-12",
-              "min": 11.5,
-              "max": 14
+              "min": 13,
+              "max": 15
             }
           ]
         }
@@ -3077,9 +3077,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16.5,
-          "maxMonths": 24,
-          "serviceRequestDate": "2024-12-24",
+          "minMonths": 18,
+          "maxMonths": 25.5,
+          "serviceRequestDate": "2024-11-23",
           "history": [
             {
               "period": "2026-04",
@@ -3123,8 +3123,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16.5,
-              "max": 24
+              "min": 18,
+              "max": 25.5
             }
           ]
         }
@@ -3137,9 +3137,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-01",
+          "minMonths": 13,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-24",
           "history": [
             {
               "period": "2026-04",
@@ -3183,8 +3183,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
-              "max": 16.5
+              "min": 13,
+              "max": 17.5
             }
           ]
         }
@@ -3198,8 +3198,8 @@
         {
           "caseType": "Application for Naturalization",
           "minMonths": 16.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-29",
+          "maxMonths": 19.5,
+          "serviceRequestDate": "2025-05-26",
           "history": [
             {
               "period": "2026-04",
@@ -3244,7 +3244,7 @@
             {
               "period": "2026-12",
               "min": 16.5,
-              "max": 18.5
+              "max": 19.5
             }
           ]
         }
@@ -3257,9 +3257,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 11.5,
-          "maxMonths": 14,
-          "serviceRequestDate": "2025-10-12",
+          "minMonths": 12.5,
+          "maxMonths": 15.5,
+          "serviceRequestDate": "2025-09-18",
           "history": [
             {
               "period": "2026-04",
@@ -3303,8 +3303,8 @@
             },
             {
               "period": "2026-12",
-              "min": 11.5,
-              "max": 14
+              "min": 12.5,
+              "max": 15.5
             }
           ]
         }
@@ -3317,9 +3317,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 19,
-          "maxMonths": 22,
-          "serviceRequestDate": "2025-02-22",
+          "minMonths": 19.5,
+          "maxMonths": 22.5,
+          "serviceRequestDate": "2025-02-20",
           "history": [
             {
               "period": "2026-04",
@@ -3363,8 +3363,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19,
-              "max": 22
+              "min": 19.5,
+              "max": 22.5
             }
           ]
         }
@@ -3379,7 +3379,7 @@
           "caseType": "Application for Naturalization",
           "minMonths": 14,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-10",
+          "serviceRequestDate": "2025-08-12",
           "history": [
             {
               "period": "2026-04",
@@ -3437,9 +3437,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 21.5,
-          "serviceRequestDate": "2025-03-06",
+          "minMonths": 15.5,
+          "maxMonths": 22.5,
+          "serviceRequestDate": "2025-02-12",
           "history": [
             {
               "period": "2026-04",
@@ -3483,8 +3483,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 21.5
+              "min": 15.5,
+              "max": 22.5
             }
           ]
         }
@@ -3497,9 +3497,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-28",
+          "minMonths": 16,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-02",
           "history": [
             {
               "period": "2026-04",
@@ -3543,8 +3543,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 18.5
+              "min": 16,
+              "max": 19
             }
           ]
         }
@@ -3557,9 +3557,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-02-02",
+          "minMonths": 17.5,
+          "maxMonths": 23.5,
+          "serviceRequestDate": "2025-01-15",
           "history": [
             {
               "period": "2026-04",
@@ -3603,8 +3603,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 22.5
+              "min": 17.5,
+              "max": 23.5
             }
           ]
         }
@@ -3617,9 +3617,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 17,
-          "serviceRequestDate": "2025-07-12",
+          "minMonths": 15,
+          "maxMonths": 18,
+          "serviceRequestDate": "2025-06-29",
           "history": [
             {
               "period": "2026-04",
@@ -3663,8 +3663,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 17
+              "min": 15,
+              "max": 18
             }
           ]
         }
@@ -3677,9 +3677,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 16,
-          "serviceRequestDate": "2025-08-16",
+          "minMonths": 15.5,
+          "maxMonths": 17.5,
+          "serviceRequestDate": "2025-07-15",
           "history": [
             {
               "period": "2026-04",
@@ -3723,8 +3723,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 16
+              "min": 15.5,
+              "max": 17.5
             }
           ]
         }
@@ -3737,9 +3737,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12,
-          "maxMonths": 17,
-          "serviceRequestDate": "2025-07-18",
+          "minMonths": 15,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-07",
           "history": [
             {
               "period": "2026-04",
@@ -3783,8 +3783,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12,
-              "max": 17
+              "min": 15,
+              "max": 19
             }
           ]
         }
@@ -3797,9 +3797,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16,
+          "minMonths": 16.5,
           "maxMonths": 24.5,
-          "serviceRequestDate": "2024-12-02",
+          "serviceRequestDate": "2024-12-22",
           "history": [
             {
               "period": "2026-04",
@@ -3843,7 +3843,7 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
+              "min": 16.5,
               "max": 24.5
             }
           ]
@@ -3857,9 +3857,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
+          "minMonths": 16.5,
           "maxMonths": 19,
-          "serviceRequestDate": "2025-05-23",
+          "serviceRequestDate": "2025-06-06",
           "history": [
             {
               "period": "2026-04",
@@ -3903,7 +3903,7 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
+              "min": 16.5,
               "max": 19
             }
           ]
@@ -3917,9 +3917,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 19,
-          "serviceRequestDate": "2025-05-22",
+          "minMonths": 13.5,
+          "maxMonths": 20.5,
+          "serviceRequestDate": "2025-04-13",
           "history": [
             {
               "period": "2026-04",
@@ -3963,8 +3963,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
-              "max": 19
+              "min": 13.5,
+              "max": 20.5
             }
           ]
         }
@@ -3977,9 +3977,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 20.5,
-          "serviceRequestDate": "2025-04-08",
+          "minMonths": 14.5,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-27",
           "history": [
             {
               "period": "2026-04",
@@ -4023,8 +4023,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 20.5
+              "min": 14.5,
+              "max": 21.5
             }
           ]
         }
@@ -4037,9 +4037,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 19,
-          "serviceRequestDate": "2025-05-19",
+          "minMonths": 16,
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-05-06",
           "history": [
             {
               "period": "2026-04",
@@ -4083,8 +4083,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 19
+              "min": 16,
+              "max": 20
             }
           ]
         }
@@ -4097,9 +4097,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-25",
+          "minMonths": 14.5,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-02",
           "history": [
             {
               "period": "2026-04",
@@ -4143,8 +4143,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 18
+              "min": 14.5,
+              "max": 19
             }
           ]
         }
@@ -4159,7 +4159,7 @@
           "caseType": "Application for Naturalization",
           "minMonths": 15.5,
           "maxMonths": 18.5,
-          "serviceRequestDate": "2025-05-30",
+          "serviceRequestDate": "2025-06-15",
           "history": [
             {
               "period": "2026-04",
@@ -4217,9 +4217,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 18,
-          "maxMonths": 25.5,
-          "serviceRequestDate": "2024-11-06",
+          "minMonths": 18.5,
+          "maxMonths": 24.5,
+          "serviceRequestDate": "2024-12-16",
           "history": [
             {
               "period": "2026-04",
@@ -4263,8 +4263,8 @@
             },
             {
               "period": "2026-12",
-              "min": 18,
-              "max": 25.5
+              "min": 18.5,
+              "max": 24.5
             }
           ]
         }
@@ -4277,9 +4277,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 11.5,
-          "maxMonths": 13,
-          "serviceRequestDate": "2025-11-19",
+          "minMonths": 12,
+          "maxMonths": 13.5,
+          "serviceRequestDate": "2025-11-17",
           "history": [
             {
               "period": "2026-04",
@@ -4323,8 +4323,8 @@
             },
             {
               "period": "2026-12",
-              "min": 11.5,
-              "max": 13
+              "min": 12,
+              "max": 13.5
             }
           ]
         }
@@ -4339,7 +4339,7 @@
           "caseType": "Application for Naturalization",
           "minMonths": 14.5,
           "maxMonths": 17,
-          "serviceRequestDate": "2025-07-18",
+          "serviceRequestDate": "2025-08-10",
           "history": [
             {
               "period": "2026-04",
@@ -4397,9 +4397,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-07-30",
+          "minMonths": 14.5,
+          "maxMonths": 17,
+          "serviceRequestDate": "2025-08-02",
           "history": [
             {
               "period": "2026-04",
@@ -4443,8 +4443,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 16.5
+              "min": 14.5,
+              "max": 17
             }
           ]
         }
@@ -4457,9 +4457,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16,
-          "maxMonths": 30,
-          "serviceRequestDate": "2024-06-19",
+          "minMonths": 16.5,
+          "maxMonths": 28,
+          "serviceRequestDate": "2024-09-06",
           "history": [
             {
               "period": "2026-04",
@@ -4503,8 +4503,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 30
+              "min": 16.5,
+              "max": 28
             }
           ]
         }
@@ -4519,7 +4519,7 @@
           "caseType": "Application for Naturalization",
           "minMonths": 14.5,
           "maxMonths": 17.5,
-          "serviceRequestDate": "2025-07-10",
+          "serviceRequestDate": "2025-07-12",
           "history": [
             {
               "period": "2026-04",
@@ -4577,9 +4577,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 18.5,
-          "serviceRequestDate": "2025-06-05",
+          "minMonths": 16,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-11",
           "history": [
             {
               "period": "2026-04",
@@ -4623,8 +4623,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 18.5
+              "min": 16,
+              "max": 19
             }
           ]
         }
@@ -4637,9 +4637,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 12.5,
-          "maxMonths": 15,
-          "serviceRequestDate": "2025-09-13",
+          "minMonths": 13,
+          "maxMonths": 16.5,
+          "serviceRequestDate": "2025-08-23",
           "history": [
             {
               "period": "2026-04",
@@ -4683,8 +4683,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
-              "max": 15
+              "min": 13,
+              "max": 16.5
             }
           ]
         }
@@ -4697,9 +4697,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 17,
+          "minMonths": 17.5,
           "maxMonths": 24.5,
-          "serviceRequestDate": "2024-12-01",
+          "serviceRequestDate": "2024-12-16",
           "history": [
             {
               "period": "2026-04",
@@ -4743,7 +4743,7 @@
             },
             {
               "period": "2026-12",
-              "min": 17,
+              "min": 17.5,
               "max": 24.5
             }
           ]
@@ -4757,9 +4757,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 17,
+          "minMonths": 17.5,
           "maxMonths": 29,
-          "serviceRequestDate": "2024-07-14",
+          "serviceRequestDate": "2024-08-02",
           "history": [
             {
               "period": "2026-04",
@@ -4803,7 +4803,7 @@
             },
             {
               "period": "2026-12",
-              "min": 17,
+              "min": 17.5,
               "max": 29
             }
           ]
@@ -4818,8 +4818,8 @@
         {
           "caseType": "Application for Naturalization",
           "minMonths": 16,
-          "maxMonths": 21.5,
-          "serviceRequestDate": "2025-02-27",
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-06",
           "history": [
             {
               "period": "2026-04",
@@ -4864,7 +4864,7 @@
             {
               "period": "2026-12",
               "min": 16,
-              "max": 21.5
+              "max": 21
             }
           ]
         }
@@ -4877,9 +4877,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13,
-          "maxMonths": 17,
-          "serviceRequestDate": "2025-07-11",
+          "minMonths": 19,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-06",
           "history": [
             {
               "period": "2026-04",
@@ -4923,8 +4923,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 17
+              "min": 19,
+              "max": 21
             }
           ]
         }
@@ -4938,8 +4938,8 @@
         {
           "caseType": "Application for Naturalization",
           "minMonths": 12,
-          "maxMonths": 15,
-          "serviceRequestDate": "2025-09-13",
+          "maxMonths": 15.5,
+          "serviceRequestDate": "2025-09-18",
           "history": [
             {
               "period": "2026-04",
@@ -4984,7 +4984,7 @@
             {
               "period": "2026-12",
               "min": 12,
-              "max": 15
+              "max": 15.5
             }
           ]
         }
@@ -4998,8 +4998,8 @@
         {
           "caseType": "Application for Naturalization",
           "minMonths": 13.5,
-          "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-05",
+          "maxMonths": 17,
+          "serviceRequestDate": "2025-07-28",
           "history": [
             {
               "period": "2026-04",
@@ -5044,7 +5044,7 @@
             {
               "period": "2026-12",
               "min": 13.5,
-              "max": 16.5
+              "max": 17
             }
           ]
         }
@@ -5057,9 +5057,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 16.5,
-          "maxMonths": 19,
-          "serviceRequestDate": "2025-05-17",
+          "minMonths": 17.5,
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-05-03",
           "history": [
             {
               "period": "2026-04",
@@ -5103,8 +5103,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16.5,
-              "max": 19
+              "min": 17.5,
+              "max": 20
             }
           ]
         }
@@ -5117,9 +5117,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 13.5,
+          "minMonths": 14,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-03",
+          "serviceRequestDate": "2025-08-19",
           "history": [
             {
               "period": "2026-04",
@@ -5163,7 +5163,7 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
+              "min": 14,
               "max": 16.5
             }
           ]
@@ -5177,8 +5177,8 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14,
-          "maxMonths": 16.5,
+          "minMonths": 14.5,
+          "maxMonths": 17,
           "serviceRequestDate": "2025-08-08",
           "history": [
             {
@@ -5223,8 +5223,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 16.5
+              "min": 14.5,
+              "max": 17
             }
           ]
         }
@@ -5237,9 +5237,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 14.5,
-          "maxMonths": 17,
-          "serviceRequestDate": "2025-07-24",
+          "minMonths": 15,
+          "maxMonths": 19,
+          "serviceRequestDate": "2025-06-03",
           "history": [
             {
               "period": "2026-04",
@@ -5283,8 +5283,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 17
+              "min": 15,
+              "max": 19
             }
           ]
         }
@@ -5297,9 +5297,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15,
-          "maxMonths": 23.5,
-          "serviceRequestDate": "2024-12-27",
+          "minMonths": 15.5,
+          "maxMonths": 24,
+          "serviceRequestDate": "2025-01-02",
           "history": [
             {
               "period": "2026-04",
@@ -5343,8 +5343,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 23.5
+              "min": 15.5,
+              "max": 24
             }
           ]
         }
@@ -5357,9 +5357,9 @@
       "cases": [
         {
           "caseType": "Application for Naturalization",
-          "minMonths": 15.5,
-          "maxMonths": 18,
-          "serviceRequestDate": "2025-06-14",
+          "minMonths": 17.5,
+          "maxMonths": 19.5,
+          "serviceRequestDate": "2025-05-12",
           "history": [
             {
               "period": "2026-04",
@@ -5403,8 +5403,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 18
+              "min": 17.5,
+              "max": 19.5
             }
           ]
         }

@@ -6,7 +6,7 @@
   "category": "student",
   "seoTitle": "Current USCIS Processing Times for OPT / STEM OPT EAD [2026]",
   "seoDesc": "Check official USCIS processing times for OPT / STEM OPT EAD (Form I-765) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -17,8 +17,8 @@
       "cases": [
         {
           "caseType": "Based on a request by a qualified F-1 academic student [(c)(3)]",
-          "minMonths": 6,
-          "maxMonths": 7,
+          "minMonths": 6.5,
+          "maxMonths": 7.5,
           "serviceRequestDate": "2026-05-25",
           "history": [
             {
@@ -63,8 +63,8 @@
             },
             {
               "period": "2026-12",
-              "min": 6,
-              "max": 7
+              "min": 6.5,
+              "max": 7.5
             }
           ]
         }

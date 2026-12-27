@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for I-526 EB-5 Investor Petition [2026]",
   "seoDesc": "Check official USCIS processing times for I-526 EB-5 Investor Petition (Form I-526) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -17,9 +17,9 @@
       "cases": [
         {
           "caseType": "Immigrant Petition by Standalone Investor",
-          "minMonths": 38,
+          "minMonths": 38.5,
           "maxMonths": 41,
-          "serviceRequestDate": "2023-07-17",
+          "serviceRequestDate": "2023-08-02",
           "history": [
             {
               "period": "2026-04",
@@ -63,7 +63,7 @@
             },
             {
               "period": "2026-12",
-              "min": 38,
+              "min": 38.5,
               "max": 41
             }
           ]

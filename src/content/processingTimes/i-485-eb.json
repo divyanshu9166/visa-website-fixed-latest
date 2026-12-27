@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for I-485 Adjustment of Status (Employment-Based) [2026]",
   "seoDesc": "Check official USCIS processing times for I-485 Adjustment of Status (Employment-Based) (Form I-485) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -17,9 +17,9 @@
       "cases": [
         {
           "caseType": "Employment-Based adjustment applications",
-          "minMonths": 10.5,
-          "maxMonths": 21.5,
-          "serviceRequestDate": "2025-03-05",
+          "minMonths": 11,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-04",
           "history": [
             {
               "period": "2026-04",
@@ -63,8 +63,8 @@
             },
             {
               "period": "2026-12",
-              "min": 10.5,
-              "max": 21.5
+              "min": 11,
+              "max": 21
             }
           ]
         }
@@ -77,9 +77,9 @@
       "cases": [
         {
           "caseType": "Employment-Based adjustment applications",
-          "minMonths": 47,
+          "minMonths": 47.5,
           "maxMonths": 51,
-          "serviceRequestDate": "2022-09-20",
+          "serviceRequestDate": "2022-09-27",
           "history": [
             {
               "period": "2026-04",
@@ -123,7 +123,7 @@
             },
             {
               "period": "2026-12",
-              "min": 47,
+              "min": 47.5,
               "max": 51
             }
           ]

@@ -6,7 +6,7 @@
   "category": "green-card",
   "seoTitle": "Current USCIS Processing Times for I-485 Adjustment of Status (Family-Based) [2026]",
   "seoDesc": "Check official USCIS processing times for I-485 Adjustment of Status (Family-Based) (Form I-485) by service center, with historical trend charts and a receipt-date predictor.",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-15",
   "dataSource": "live",
   "sourceUrl": "https://immigrationtimes.org/data/",
   "servicecenters": [
@@ -18,8 +18,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 14,
-          "maxMonths": 31,
-          "serviceRequestDate": "2024-05-24",
+          "maxMonths": 26.5,
+          "serviceRequestDate": "2024-10-12",
           "history": [
             {
               "period": "2026-04",
@@ -64,7 +64,7 @@
             {
               "period": "2026-12",
               "min": 14,
-              "max": 31
+              "max": 26.5
             }
           ]
         }
@@ -78,8 +78,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 14.5,
-          "maxMonths": 34.5,
-          "serviceRequestDate": "2024-02-06",
+          "maxMonths": 34,
+          "serviceRequestDate": "2024-03-07",
           "history": [
             {
               "period": "2026-04",
@@ -124,7 +124,7 @@
             {
               "period": "2026-12",
               "min": 14.5,
-              "max": 34.5
+              "max": 34
             }
           ]
         }
@@ -137,9 +137,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 15,
-          "maxMonths": 28,
-          "serviceRequestDate": "2024-08-22",
+          "minMonths": 14.5,
+          "maxMonths": 26.5,
+          "serviceRequestDate": "2024-10-14",
           "history": [
             {
               "period": "2026-04",
@@ -183,8 +183,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 28
+              "min": 14.5,
+              "max": 26.5
             }
           ]
         }
@@ -197,9 +197,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19.5,
-          "maxMonths": 33.5,
-          "serviceRequestDate": "2024-03-05",
+          "minMonths": 16.5,
+          "maxMonths": 29.5,
+          "serviceRequestDate": "2024-07-20",
           "history": [
             {
               "period": "2026-04",
@@ -243,8 +243,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19.5,
-              "max": 33.5
+              "min": 16.5,
+              "max": 29.5
             }
           ]
         }
@@ -257,9 +257,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 17.5,
+          "minMonths": 18,
           "maxMonths": 31,
-          "serviceRequestDate": "2024-05-20",
+          "serviceRequestDate": "2024-06-05",
           "history": [
             {
               "period": "2026-04",
@@ -303,7 +303,7 @@
             },
             {
               "period": "2026-12",
-              "min": 17.5,
+              "min": 18,
               "max": 31
             }
           ]
@@ -318,8 +318,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 19.5,
-          "maxMonths": 31,
-          "serviceRequestDate": "2024-05-26",
+          "maxMonths": 30.5,
+          "serviceRequestDate": "2024-06-20",
           "history": [
             {
               "period": "2026-04",
@@ -364,7 +364,7 @@
             {
               "period": "2026-12",
               "min": 19.5,
-              "max": 31
+              "max": 30.5
             }
           ]
         }
@@ -377,9 +377,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19.5,
-          "maxMonths": 40.5,
-          "serviceRequestDate": "2023-08-11",
+          "minMonths": 18,
+          "maxMonths": 38.5,
+          "serviceRequestDate": "2023-10-14",
           "history": [
             {
               "period": "2026-04",
@@ -423,8 +423,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19.5,
-              "max": 40.5
+              "min": 18,
+              "max": 38.5
             }
           ]
         }
@@ -437,9 +437,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19,
-          "maxMonths": 37.5,
-          "serviceRequestDate": "2023-10-28",
+          "minMonths": 23,
+          "maxMonths": 40.5,
+          "serviceRequestDate": "2023-08-19",
           "history": [
             {
               "period": "2026-04",
@@ -483,8 +483,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19,
-              "max": 37.5
+              "min": 23,
+              "max": 40.5
             }
           ]
         }
@@ -498,8 +498,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15.5,
-          "maxMonths": 28,
-          "serviceRequestDate": "2024-08-14",
+          "maxMonths": 26,
+          "serviceRequestDate": "2024-11-10",
           "history": [
             {
               "period": "2026-04",
@@ -544,7 +544,7 @@
             {
               "period": "2026-12",
               "min": 15.5,
-              "max": 28
+              "max": 26
             }
           ]
         }
@@ -558,8 +558,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 11.5,
-          "maxMonths": 19.5,
-          "serviceRequestDate": "2025-05-03",
+          "maxMonths": 18,
+          "serviceRequestDate": "2025-06-28",
           "history": [
             {
               "period": "2026-04",
@@ -604,7 +604,7 @@
             {
               "period": "2026-12",
               "min": 11.5,
-              "max": 19.5
+              "max": 18
             }
           ]
         }
@@ -619,7 +619,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 14.5,
           "maxMonths": 20.5,
-          "serviceRequestDate": "2025-03-27",
+          "serviceRequestDate": "2025-04-12",
           "history": [
             {
               "period": "2026-04",
@@ -677,9 +677,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 22,
-          "maxMonths": 46.5,
-          "serviceRequestDate": "2023-02-05",
+          "minMonths": 20,
+          "maxMonths": 43,
+          "serviceRequestDate": "2023-05-30",
           "history": [
             {
               "period": "2026-04",
@@ -723,8 +723,8 @@
             },
             {
               "period": "2026-12",
-              "min": 22,
-              "max": 46.5
+              "min": 20,
+              "max": 43
             }
           ]
         }
@@ -737,9 +737,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-01-31",
+          "minMonths": 14.5,
+          "maxMonths": 23.5,
+          "serviceRequestDate": "2025-01-24",
           "history": [
             {
               "period": "2026-04",
@@ -783,8 +783,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 22.5
+              "min": 14.5,
+              "max": 23.5
             }
           ]
         }
@@ -798,8 +798,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 18,
-          "maxMonths": 36,
-          "serviceRequestDate": "2023-12-12",
+          "maxMonths": 34.5,
+          "serviceRequestDate": "2024-02-11",
           "history": [
             {
               "period": "2026-04",
@@ -844,7 +844,7 @@
             {
               "period": "2026-12",
               "min": 18,
-              "max": 36
+              "max": 34.5
             }
           ]
         }
@@ -857,9 +857,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14,
+          "minMonths": 14.5,
           "maxMonths": 22.5,
-          "serviceRequestDate": "2025-02-02",
+          "serviceRequestDate": "2025-02-23",
           "history": [
             {
               "period": "2026-04",
@@ -903,7 +903,7 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
+              "min": 14.5,
               "max": 22.5
             }
           ]
@@ -917,9 +917,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 17.5,
-          "maxMonths": 29,
-          "serviceRequestDate": "2024-07-25",
+          "minMonths": 18.5,
+          "maxMonths": 31.5,
+          "serviceRequestDate": "2024-05-14",
           "history": [
             {
               "period": "2026-04",
@@ -963,8 +963,8 @@
             },
             {
               "period": "2026-12",
-              "min": 17.5,
-              "max": 29
+              "min": 18.5,
+              "max": 31.5
             }
           ]
         }
@@ -979,7 +979,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 16,
           "maxMonths": 31,
-          "serviceRequestDate": "2024-05-12",
+          "serviceRequestDate": "2024-06-10",
           "history": [
             {
               "period": "2026-04",
@@ -1037,9 +1037,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 17,
-          "maxMonths": 27,
-          "serviceRequestDate": "2024-09-13",
+          "minMonths": 17.5,
+          "maxMonths": 29,
+          "serviceRequestDate": "2024-08-09",
           "history": [
             {
               "period": "2026-04",
@@ -1083,8 +1083,8 @@
             },
             {
               "period": "2026-12",
-              "min": 17,
-              "max": 27
+              "min": 17.5,
+              "max": 29
             }
           ]
         }
@@ -1097,9 +1097,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14.5,
-          "maxMonths": 29.5,
-          "serviceRequestDate": "2024-06-26",
+          "minMonths": 15.5,
+          "maxMonths": 29,
+          "serviceRequestDate": "2024-08-09",
           "history": [
             {
               "period": "2026-04",
@@ -1143,8 +1143,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 29.5
+              "min": 15.5,
+              "max": 29
             }
           ]
         }
@@ -1158,8 +1158,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 23.5,
-          "maxMonths": 39.5,
-          "serviceRequestDate": "2023-08-31",
+          "maxMonths": 39,
+          "serviceRequestDate": "2023-10-06",
           "history": [
             {
               "period": "2026-04",
@@ -1204,7 +1204,7 @@
             {
               "period": "2026-12",
               "min": 23.5,
-              "max": 39.5
+              "max": 39
             }
           ]
         }
@@ -1217,9 +1217,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 15,
-          "maxMonths": 33.5,
-          "serviceRequestDate": "2024-02-29",
+          "minMonths": 15.5,
+          "maxMonths": 31.5,
+          "serviceRequestDate": "2024-05-19",
           "history": [
             {
               "period": "2026-04",
@@ -1263,8 +1263,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 33.5
+              "min": 15.5,
+              "max": 31.5
             }
           ]
         }
@@ -1277,9 +1277,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 15,
+          "minMonths": 15.5,
           "maxMonths": 22,
-          "serviceRequestDate": "2025-02-09",
+          "serviceRequestDate": "2025-02-28",
           "history": [
             {
               "period": "2026-04",
@@ -1323,7 +1323,7 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
+              "min": 15.5,
               "max": 22
             }
           ]
@@ -1338,8 +1338,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 13.5,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-01-26",
+          "maxMonths": 23.5,
+          "serviceRequestDate": "2025-01-21",
           "history": [
             {
               "period": "2026-04",
@@ -1384,7 +1384,7 @@
             {
               "period": "2026-12",
               "min": 13.5,
-              "max": 22.5
+              "max": 23.5
             }
           ]
         }
@@ -1397,9 +1397,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19,
-          "maxMonths": 39,
-          "serviceRequestDate": "2023-09-16",
+          "minMonths": 20,
+          "maxMonths": 37.5,
+          "serviceRequestDate": "2023-11-13",
           "history": [
             {
               "period": "2026-04",
@@ -1443,8 +1443,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19,
-              "max": 39
+              "min": 20,
+              "max": 37.5
             }
           ]
         }
@@ -1457,9 +1457,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14.5,
-          "maxMonths": 20,
-          "serviceRequestDate": "2025-04-13",
+          "minMonths": 15.5,
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-03-31",
           "history": [
             {
               "period": "2026-04",
@@ -1503,8 +1503,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 20
+              "min": 15.5,
+              "max": 21
             }
           ]
         }
@@ -1519,7 +1519,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 16,
           "maxMonths": 22,
-          "serviceRequestDate": "2025-02-20",
+          "serviceRequestDate": "2025-02-27",
           "history": [
             {
               "period": "2026-04",
@@ -1578,8 +1578,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 18,
-          "maxMonths": 36,
-          "serviceRequestDate": "2023-12-19",
+          "maxMonths": 35,
+          "serviceRequestDate": "2024-01-29",
           "history": [
             {
               "period": "2026-04",
@@ -1624,7 +1624,7 @@
             {
               "period": "2026-12",
               "min": 18,
-              "max": 36
+              "max": 35
             }
           ]
         }
@@ -1637,9 +1637,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 9.5,
+          "minMonths": 10,
           "maxMonths": 14.5,
-          "serviceRequestDate": "2025-09-25",
+          "serviceRequestDate": "2025-10-11",
           "history": [
             {
               "period": "2026-04",
@@ -1683,7 +1683,7 @@
             },
             {
               "period": "2026-12",
-              "min": 9.5,
+              "min": 10,
               "max": 14.5
             }
           ]
@@ -1697,9 +1697,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 24,
-          "maxMonths": 41.5,
-          "serviceRequestDate": "2023-07-07",
+          "minMonths": 19.5,
+          "maxMonths": 37.5,
+          "serviceRequestDate": "2023-11-15",
           "history": [
             {
               "period": "2026-04",
@@ -1743,8 +1743,8 @@
             },
             {
               "period": "2026-12",
-              "min": 24,
-              "max": 41.5
+              "min": 19.5,
+              "max": 37.5
             }
           ]
         }
@@ -1757,9 +1757,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 13.5,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-01-27",
+          "minMonths": 14,
+          "maxMonths": 23,
+          "serviceRequestDate": "2025-01-28",
           "history": [
             {
               "period": "2026-04",
@@ -1803,8 +1803,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 22.5
+              "min": 14,
+              "max": 23
             }
           ]
         }
@@ -1818,8 +1818,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 12.5,
-          "maxMonths": 21,
-          "serviceRequestDate": "2025-03-16",
+          "maxMonths": 20,
+          "serviceRequestDate": "2025-05-05",
           "history": [
             {
               "period": "2026-04",
@@ -1864,7 +1864,7 @@
             {
               "period": "2026-12",
               "min": 12.5,
-              "max": 21
+              "max": 20
             }
           ]
         }
@@ -1877,9 +1877,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 20.5,
-          "maxMonths": 37,
-          "serviceRequestDate": "2023-11-16",
+          "minMonths": 21,
+          "maxMonths": 36.5,
+          "serviceRequestDate": "2023-12-13",
           "history": [
             {
               "period": "2026-04",
@@ -1923,8 +1923,8 @@
             },
             {
               "period": "2026-12",
-              "min": 20.5,
-              "max": 37
+              "min": 21,
+              "max": 36.5
             }
           ]
         }
@@ -1939,7 +1939,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 12.5,
           "maxMonths": 26.5,
-          "serviceRequestDate": "2024-10-04",
+          "serviceRequestDate": "2024-10-20",
           "history": [
             {
               "period": "2026-04",
@@ -1997,9 +1997,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 24.5,
-          "maxMonths": 39.5,
-          "serviceRequestDate": "2023-09-03",
+          "minMonths": 23.5,
+          "maxMonths": 40.5,
+          "serviceRequestDate": "2023-08-27",
           "history": [
             {
               "period": "2026-04",
@@ -2043,8 +2043,8 @@
             },
             {
               "period": "2026-12",
-              "min": 24.5,
-              "max": 39.5
+              "min": 23.5,
+              "max": 40.5
             }
           ]
         }
@@ -2057,9 +2057,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 20.5,
-          "maxMonths": 34.5,
-          "serviceRequestDate": "2024-01-29",
+          "minMonths": 21.5,
+          "maxMonths": 35,
+          "serviceRequestDate": "2024-02-09",
           "history": [
             {
               "period": "2026-04",
@@ -2103,8 +2103,8 @@
             },
             {
               "period": "2026-12",
-              "min": 20.5,
-              "max": 34.5
+              "min": 21.5,
+              "max": 35
             }
           ]
         }
@@ -2117,9 +2117,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16.5,
-          "maxMonths": 29.5,
-          "serviceRequestDate": "2024-07-02",
+          "minMonths": 18,
+          "maxMonths": 29,
+          "serviceRequestDate": "2024-08-04",
           "history": [
             {
               "period": "2026-04",
@@ -2163,8 +2163,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16.5,
-              "max": 29.5
+              "min": 18,
+              "max": 29
             }
           ]
         }
@@ -2177,9 +2177,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16,
-          "maxMonths": 26.5,
-          "serviceRequestDate": "2024-10-08",
+          "minMonths": 16.5,
+          "maxMonths": 27,
+          "serviceRequestDate": "2024-10-06",
           "history": [
             {
               "period": "2026-04",
@@ -2223,8 +2223,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 26.5
+              "min": 16.5,
+              "max": 27
             }
           ]
         }
@@ -2237,9 +2237,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14,
-          "maxMonths": 33.5,
-          "serviceRequestDate": "2024-03-06",
+          "minMonths": 13.5,
+          "maxMonths": 28,
+          "serviceRequestDate": "2024-09-06",
           "history": [
             {
               "period": "2026-04",
@@ -2283,8 +2283,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 33.5
+              "min": 13.5,
+              "max": 28
             }
           ]
         }
@@ -2297,9 +2297,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 22.5,
-          "maxMonths": 43,
-          "serviceRequestDate": "2023-05-14",
+          "minMonths": 22,
+          "maxMonths": 42.5,
+          "serviceRequestDate": "2023-06-20",
           "history": [
             {
               "period": "2026-04",
@@ -2343,8 +2343,8 @@
             },
             {
               "period": "2026-12",
-              "min": 22.5,
-              "max": 43
+              "min": 22,
+              "max": 42.5
             }
           ]
         }
@@ -2357,9 +2357,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14.5,
-          "maxMonths": 29.5,
-          "serviceRequestDate": "2024-07-07",
+          "minMonths": 14,
+          "maxMonths": 27.5,
+          "serviceRequestDate": "2024-09-17",
           "history": [
             {
               "period": "2026-04",
@@ -2403,8 +2403,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14.5,
-              "max": 29.5
+              "min": 14,
+              "max": 27.5
             }
           ]
         }
@@ -2418,8 +2418,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 13,
-          "maxMonths": 32,
-          "serviceRequestDate": "2024-04-17",
+          "maxMonths": 30.5,
+          "serviceRequestDate": "2024-06-14",
           "history": [
             {
               "period": "2026-04",
@@ -2464,7 +2464,7 @@
             {
               "period": "2026-12",
               "min": 13,
-              "max": 32
+              "max": 30.5
             }
           ]
         }
@@ -2477,9 +2477,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 12,
-          "maxMonths": 22,
-          "serviceRequestDate": "2025-02-16",
+          "minMonths": 11.5,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-27",
           "history": [
             {
               "period": "2026-04",
@@ -2523,8 +2523,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12,
-              "max": 22
+              "min": 11.5,
+              "max": 21.5
             }
           ]
         }
@@ -2537,9 +2537,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 22.5,
-          "maxMonths": 37.5,
-          "serviceRequestDate": "2023-11-08",
+          "minMonths": 23.5,
+          "maxMonths": 39,
+          "serviceRequestDate": "2023-10-07",
           "history": [
             {
               "period": "2026-04",
@@ -2583,8 +2583,8 @@
             },
             {
               "period": "2026-12",
-              "min": 22.5,
-              "max": 37.5
+              "min": 23.5,
+              "max": 39
             }
           ]
         }
@@ -2597,9 +2597,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 13.5,
-          "maxMonths": 22,
-          "serviceRequestDate": "2025-02-23",
+          "minMonths": 13,
+          "maxMonths": 21.5,
+          "serviceRequestDate": "2025-03-18",
           "history": [
             {
               "period": "2026-04",
@@ -2643,8 +2643,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 22
+              "min": 13,
+              "max": 21.5
             }
           ]
         }
@@ -2657,9 +2657,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 23,
-          "maxMonths": 34,
-          "serviceRequestDate": "2024-02-20",
+          "minMonths": 22.5,
+          "maxMonths": 33.5,
+          "serviceRequestDate": "2024-03-23",
           "history": [
             {
               "period": "2026-04",
@@ -2703,8 +2703,8 @@
             },
             {
               "period": "2026-12",
-              "min": 23,
-              "max": 34
+              "min": 22.5,
+              "max": 33.5
             }
           ]
         }
@@ -2717,9 +2717,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16.5,
+          "minMonths": 17,
           "maxMonths": 23,
-          "serviceRequestDate": "2025-01-15",
+          "serviceRequestDate": "2025-01-27",
           "history": [
             {
               "period": "2026-04",
@@ -2763,7 +2763,7 @@
             },
             {
               "period": "2026-12",
-              "min": 16.5,
+              "min": 17,
               "max": 23
             }
           ]
@@ -2777,9 +2777,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 17.5,
-          "maxMonths": 40,
-          "serviceRequestDate": "2023-08-13",
+          "minMonths": 16.5,
+          "maxMonths": 39.5,
+          "serviceRequestDate": "2023-09-19",
           "history": [
             {
               "period": "2026-04",
@@ -2823,8 +2823,8 @@
             },
             {
               "period": "2026-12",
-              "min": 17.5,
-              "max": 40
+              "min": 16.5,
+              "max": 39.5
             }
           ]
         }
@@ -2838,8 +2838,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15.5,
-          "maxMonths": 38.5,
-          "serviceRequestDate": "2023-10-04",
+          "maxMonths": 35.5,
+          "serviceRequestDate": "2024-01-23",
           "history": [
             {
               "period": "2026-04",
@@ -2884,7 +2884,7 @@
             {
               "period": "2026-12",
               "min": 15.5,
-              "max": 38.5
+              "max": 35.5
             }
           ]
         }
@@ -2898,8 +2898,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 21,
-          "maxMonths": 31,
-          "serviceRequestDate": "2024-05-22",
+          "maxMonths": 32,
+          "serviceRequestDate": "2024-05-05",
           "history": [
             {
               "period": "2026-04",
@@ -2944,7 +2944,7 @@
             {
               "period": "2026-12",
               "min": 21,
-              "max": 31
+              "max": 32
             }
           ]
         }
@@ -2957,9 +2957,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 22,
-          "maxMonths": 37.5,
-          "serviceRequestDate": "2023-10-30",
+          "minMonths": 21.5,
+          "maxMonths": 35.5,
+          "serviceRequestDate": "2024-01-24",
           "history": [
             {
               "period": "2026-04",
@@ -3003,8 +3003,8 @@
             },
             {
               "period": "2026-12",
-              "min": 22,
-              "max": 37.5
+              "min": 21.5,
+              "max": 35.5
             }
           ]
         }
@@ -3017,9 +3017,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16,
-          "maxMonths": 30,
-          "serviceRequestDate": "2024-06-25",
+          "minMonths": 15,
+          "maxMonths": 27,
+          "serviceRequestDate": "2024-10-08",
           "history": [
             {
               "period": "2026-04",
@@ -3063,8 +3063,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 30
+              "min": 15,
+              "max": 27
             }
           ]
         }
@@ -3077,9 +3077,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 24,
-          "maxMonths": 38.5,
-          "serviceRequestDate": "2023-10-11",
+          "minMonths": 25.5,
+          "maxMonths": 40.5,
+          "serviceRequestDate": "2023-08-20",
           "history": [
             {
               "period": "2026-04",
@@ -3123,8 +3123,8 @@
             },
             {
               "period": "2026-12",
-              "min": 24,
-              "max": 38.5
+              "min": 25.5,
+              "max": 40.5
             }
           ]
         }
@@ -3137,9 +3137,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 20,
-          "maxMonths": 39,
-          "serviceRequestDate": "2023-09-21",
+          "minMonths": 20.5,
+          "maxMonths": 37,
+          "serviceRequestDate": "2023-11-30",
           "history": [
             {
               "period": "2026-04",
@@ -3183,8 +3183,8 @@
             },
             {
               "period": "2026-12",
-              "min": 20,
-              "max": 39
+              "min": 20.5,
+              "max": 37
             }
           ]
         }
@@ -3198,8 +3198,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15.5,
-          "maxMonths": 29.5,
-          "serviceRequestDate": "2024-06-26",
+          "maxMonths": 31,
+          "serviceRequestDate": "2024-06-11",
           "history": [
             {
               "period": "2026-04",
@@ -3244,7 +3244,7 @@
             {
               "period": "2026-12",
               "min": 15.5,
-              "max": 29.5
+              "max": 31
             }
           ]
         }
@@ -3258,8 +3258,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 12,
-          "maxMonths": 28.5,
-          "serviceRequestDate": "2024-08-03",
+          "maxMonths": 26,
+          "serviceRequestDate": "2024-11-09",
           "history": [
             {
               "period": "2026-04",
@@ -3304,7 +3304,7 @@
             {
               "period": "2026-12",
               "min": 12,
-              "max": 28.5
+              "max": 26
             }
           ]
         }
@@ -3319,7 +3319,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 22.5,
           "maxMonths": 32,
-          "serviceRequestDate": "2024-04-24",
+          "serviceRequestDate": "2024-05-10",
           "history": [
             {
               "period": "2026-04",
@@ -3378,8 +3378,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 17.5,
-          "maxMonths": 32.5,
-          "serviceRequestDate": "2024-03-28",
+          "maxMonths": 31,
+          "serviceRequestDate": "2024-06-11",
           "history": [
             {
               "period": "2026-04",
@@ -3424,7 +3424,7 @@
             {
               "period": "2026-12",
               "min": 17.5,
-              "max": 32.5
+              "max": 31
             }
           ]
         }
@@ -3437,9 +3437,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 23,
-          "maxMonths": 42,
-          "serviceRequestDate": "2023-06-19",
+          "minMonths": 24.5,
+          "maxMonths": 41.5,
+          "serviceRequestDate": "2023-07-17",
           "history": [
             {
               "period": "2026-04",
@@ -3483,8 +3483,8 @@
             },
             {
               "period": "2026-12",
-              "min": 23,
-              "max": 42
+              "min": 24.5,
+              "max": 41.5
             }
           ]
         }
@@ -3497,9 +3497,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 13,
-          "maxMonths": 22.5,
-          "serviceRequestDate": "2025-02-03",
+          "minMonths": 12.5,
+          "maxMonths": 22,
+          "serviceRequestDate": "2025-03-04",
           "history": [
             {
               "period": "2026-04",
@@ -3543,8 +3543,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 22.5
+              "min": 12.5,
+              "max": 22
             }
           ]
         }
@@ -3557,9 +3557,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19,
-          "maxMonths": 30.5,
-          "serviceRequestDate": "2024-06-09",
+          "minMonths": 18.5,
+          "maxMonths": 30,
+          "serviceRequestDate": "2024-07-10",
           "history": [
             {
               "period": "2026-04",
@@ -3603,8 +3603,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19,
-              "max": 30.5
+              "min": 18.5,
+              "max": 30
             }
           ]
         }
@@ -3618,8 +3618,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15.5,
-          "maxMonths": 29,
-          "serviceRequestDate": "2024-07-11",
+          "maxMonths": 27.5,
+          "serviceRequestDate": "2024-09-19",
           "history": [
             {
               "period": "2026-04",
@@ -3664,7 +3664,7 @@
             {
               "period": "2026-12",
               "min": 15.5,
-              "max": 29
+              "max": 27.5
             }
           ]
         }
@@ -3678,8 +3678,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 12,
-          "maxMonths": 21.5,
-          "serviceRequestDate": "2025-03-11",
+          "maxMonths": 21,
+          "serviceRequestDate": "2025-04-09",
           "history": [
             {
               "period": "2026-04",
@@ -3724,7 +3724,7 @@
             {
               "period": "2026-12",
               "min": 12,
-              "max": 21.5
+              "max": 21
             }
           ]
         }
@@ -3738,8 +3738,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 14.5,
-          "maxMonths": 26,
-          "serviceRequestDate": "2024-10-13",
+          "maxMonths": 25.5,
+          "serviceRequestDate": "2024-11-13",
           "history": [
             {
               "period": "2026-04",
@@ -3784,7 +3784,7 @@
             {
               "period": "2026-12",
               "min": 14.5,
-              "max": 26
+              "max": 25.5
             }
           ]
         }
@@ -3797,9 +3797,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19,
-          "maxMonths": 35.5,
-          "serviceRequestDate": "2024-01-08",
+          "minMonths": 16.5,
+          "maxMonths": 33,
+          "serviceRequestDate": "2024-03-30",
           "history": [
             {
               "period": "2026-04",
@@ -3843,8 +3843,8 @@
             },
             {
               "period": "2026-12",
-              "min": 19,
-              "max": 35.5
+              "min": 16.5,
+              "max": 33
             }
           ]
         }
@@ -3857,9 +3857,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16,
-          "maxMonths": 34.5,
-          "serviceRequestDate": "2024-01-30",
+          "minMonths": 14.5,
+          "maxMonths": 31,
+          "serviceRequestDate": "2024-05-28",
           "history": [
             {
               "period": "2026-04",
@@ -3903,8 +3903,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 34.5
+              "min": 14.5,
+              "max": 31
             }
           ]
         }
@@ -3917,9 +3917,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 12.5,
-          "maxMonths": 21,
-          "serviceRequestDate": "2025-03-23",
+          "minMonths": 12,
+          "maxMonths": 20.5,
+          "serviceRequestDate": "2025-04-20",
           "history": [
             {
               "period": "2026-04",
@@ -3963,8 +3963,8 @@
             },
             {
               "period": "2026-12",
-              "min": 12.5,
-              "max": 21
+              "min": 12,
+              "max": 20.5
             }
           ]
         }
@@ -3977,9 +3977,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 21,
-          "maxMonths": 40,
-          "serviceRequestDate": "2023-08-24",
+          "minMonths": 18.5,
+          "maxMonths": 38,
+          "serviceRequestDate": "2023-10-30",
           "history": [
             {
               "period": "2026-04",
@@ -4023,8 +4023,8 @@
             },
             {
               "period": "2026-12",
-              "min": 21,
-              "max": 40
+              "min": 18.5,
+              "max": 38
             }
           ]
         }
@@ -4037,9 +4037,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 25,
-          "maxMonths": 40,
-          "serviceRequestDate": "2023-08-20",
+          "minMonths": 24.5,
+          "maxMonths": 39.5,
+          "serviceRequestDate": "2023-09-21",
           "history": [
             {
               "period": "2026-04",
@@ -4083,8 +4083,8 @@
             },
             {
               "period": "2026-12",
-              "min": 25,
-              "max": 40
+              "min": 24.5,
+              "max": 39.5
             }
           ]
         }
@@ -4099,7 +4099,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 20,
           "maxMonths": 36.5,
-          "serviceRequestDate": "2023-11-29",
+          "serviceRequestDate": "2023-12-21",
           "history": [
             {
               "period": "2026-04",
@@ -4157,9 +4157,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 30,
-          "maxMonths": 43.5,
-          "serviceRequestDate": "2023-04-29",
+          "minMonths": 24.5,
+          "maxMonths": 42,
+          "serviceRequestDate": "2023-07-06",
           "history": [
             {
               "period": "2026-04",
@@ -4203,8 +4203,8 @@
             },
             {
               "period": "2026-12",
-              "min": 30,
-              "max": 43.5
+              "min": 24.5,
+              "max": 42
             }
           ]
         }
@@ -4217,9 +4217,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16,
-          "maxMonths": 34.5,
-          "serviceRequestDate": "2024-02-01",
+          "minMonths": 15.5,
+          "maxMonths": 32.5,
+          "serviceRequestDate": "2024-04-20",
           "history": [
             {
               "period": "2026-04",
@@ -4263,8 +4263,8 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
-              "max": 34.5
+              "min": 15.5,
+              "max": 32.5
             }
           ]
         }
@@ -4277,9 +4277,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 15.5,
-          "maxMonths": 27.5,
-          "serviceRequestDate": "2024-09-04",
+          "minMonths": 15,
+          "maxMonths": 25.5,
+          "serviceRequestDate": "2024-11-11",
           "history": [
             {
               "period": "2026-04",
@@ -4323,8 +4323,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15.5,
-              "max": 27.5
+              "min": 15,
+              "max": 25.5
             }
           ]
         }
@@ -4338,8 +4338,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15,
-          "maxMonths": 28.5,
-          "serviceRequestDate": "2024-08-07",
+          "maxMonths": 26,
+          "serviceRequestDate": "2024-11-10",
           "history": [
             {
               "period": "2026-04",
@@ -4384,7 +4384,7 @@
             {
               "period": "2026-12",
               "min": 15,
-              "max": 28.5
+              "max": 26
             }
           ]
         }
@@ -4397,9 +4397,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 38.5,
-          "maxMonths": 56.5,
-          "serviceRequestDate": "2022-04-02",
+          "minMonths": 35.5,
+          "maxMonths": 55.5,
+          "serviceRequestDate": "2022-05-13",
           "history": [
             {
               "period": "2026-04",
@@ -4443,8 +4443,8 @@
             },
             {
               "period": "2026-12",
-              "min": 38.5,
-              "max": 56.5
+              "min": 35.5,
+              "max": 55.5
             }
           ]
         }
@@ -4458,8 +4458,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 15,
-          "maxMonths": 39,
-          "serviceRequestDate": "2023-09-13",
+          "maxMonths": 38,
+          "serviceRequestDate": "2023-10-31",
           "history": [
             {
               "period": "2026-04",
@@ -4504,7 +4504,7 @@
             {
               "period": "2026-12",
               "min": 15,
-              "max": 39
+              "max": 38
             }
           ]
         }
@@ -4518,8 +4518,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 12,
-          "maxMonths": 37,
-          "serviceRequestDate": "2023-11-14",
+          "maxMonths": 33.5,
+          "serviceRequestDate": "2024-03-13",
           "history": [
             {
               "period": "2026-04",
@@ -4564,7 +4564,7 @@
             {
               "period": "2026-12",
               "min": 12,
-              "max": 37
+              "max": 33.5
             }
           ]
         }
@@ -4577,9 +4577,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 15,
-          "maxMonths": 22,
-          "serviceRequestDate": "2025-02-17",
+          "minMonths": 16,
+          "maxMonths": 23.5,
+          "serviceRequestDate": "2025-01-11",
           "history": [
             {
               "period": "2026-04",
@@ -4623,8 +4623,8 @@
             },
             {
               "period": "2026-12",
-              "min": 15,
-              "max": 22
+              "min": 16,
+              "max": 23.5
             }
           ]
         }
@@ -4638,8 +4638,8 @@
         {
           "caseType": "Family-Based adjustment applications",
           "minMonths": 14,
-          "maxMonths": 24.5,
-          "serviceRequestDate": "2024-12-06",
+          "maxMonths": 24,
+          "serviceRequestDate": "2025-01-08",
           "history": [
             {
               "period": "2026-04",
@@ -4684,7 +4684,7 @@
             {
               "period": "2026-12",
               "min": 14,
-              "max": 24.5
+              "max": 24
             }
           ]
         }
@@ -4697,9 +4697,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 13,
-          "maxMonths": 33.5,
-          "serviceRequestDate": "2024-03-04",
+          "minMonths": 13.5,
+          "maxMonths": 30.5,
+          "serviceRequestDate": "2024-06-26",
           "history": [
             {
               "period": "2026-04",
@@ -4743,8 +4743,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13,
-              "max": 33.5
+              "min": 13.5,
+              "max": 30.5
             }
           ]
         }
@@ -4757,9 +4757,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 27,
+          "minMonths": 24,
           "maxMonths": 43,
-          "serviceRequestDate": "2023-05-13",
+          "serviceRequestDate": "2023-06-03",
           "history": [
             {
               "period": "2026-04",
@@ -4803,7 +4803,7 @@
             },
             {
               "period": "2026-12",
-              "min": 27,
+              "min": 24,
               "max": 43
             }
           ]
@@ -4817,9 +4817,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 17.5,
-          "maxMonths": 34,
-          "serviceRequestDate": "2024-02-14",
+          "minMonths": 16.5,
+          "maxMonths": 32,
+          "serviceRequestDate": "2024-05-05",
           "history": [
             {
               "period": "2026-04",
@@ -4863,8 +4863,8 @@
             },
             {
               "period": "2026-12",
-              "min": 17.5,
-              "max": 34
+              "min": 16.5,
+              "max": 32
             }
           ]
         }
@@ -4877,9 +4877,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 16,
+          "minMonths": 15.5,
           "maxMonths": 28.5,
-          "serviceRequestDate": "2024-08-01",
+          "serviceRequestDate": "2024-08-17",
           "history": [
             {
               "period": "2026-04",
@@ -4923,7 +4923,7 @@
             },
             {
               "period": "2026-12",
-              "min": 16,
+              "min": 15.5,
               "max": 28.5
             }
           ]
@@ -4939,7 +4939,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 10.5,
           "maxMonths": 16.5,
-          "serviceRequestDate": "2025-08-05",
+          "serviceRequestDate": "2025-08-21",
           "history": [
             {
               "period": "2026-04",
@@ -4997,9 +4997,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 13.5,
-          "maxMonths": 26,
-          "serviceRequestDate": "2024-10-22",
+          "minMonths": 14,
+          "maxMonths": 24,
+          "serviceRequestDate": "2024-12-28",
           "history": [
             {
               "period": "2026-04",
@@ -5043,8 +5043,8 @@
             },
             {
               "period": "2026-12",
-              "min": 13.5,
-              "max": 26
+              "min": 14,
+              "max": 24
             }
           ]
         }
@@ -5057,9 +5057,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 19.5,
+          "minMonths": 21,
           "maxMonths": 32.5,
-          "serviceRequestDate": "2024-04-05",
+          "serviceRequestDate": "2024-04-21",
           "history": [
             {
               "period": "2026-04",
@@ -5103,7 +5103,7 @@
             },
             {
               "period": "2026-12",
-              "min": 19.5,
+              "min": 21,
               "max": 32.5
             }
           ]
@@ -5117,9 +5117,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 11,
-          "maxMonths": 14.5,
-          "serviceRequestDate": "2025-10-01",
+          "minMonths": 12,
+          "maxMonths": 15.5,
+          "serviceRequestDate": "2025-09-13",
           "history": [
             {
               "period": "2026-04",
@@ -5163,8 +5163,8 @@
             },
             {
               "period": "2026-12",
-              "min": 11,
-              "max": 14.5
+              "min": 12,
+              "max": 15.5
             }
           ]
         }
@@ -5177,9 +5177,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 18.5,
+          "minMonths": 18,
           "maxMonths": 24,
-          "serviceRequestDate": "2024-12-12",
+          "serviceRequestDate": "2025-01-04",
           "history": [
             {
               "period": "2026-04",
@@ -5223,7 +5223,7 @@
             },
             {
               "period": "2026-12",
-              "min": 18.5,
+              "min": 18,
               "max": 24
             }
           ]
@@ -5237,9 +5237,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 14,
-          "maxMonths": 31,
-          "serviceRequestDate": "2024-05-21",
+          "minMonths": 15,
+          "maxMonths": 29.5,
+          "serviceRequestDate": "2024-07-24",
           "history": [
             {
               "period": "2026-04",
@@ -5283,8 +5283,8 @@
             },
             {
               "period": "2026-12",
-              "min": 14,
-              "max": 31
+              "min": 15,
+              "max": 29.5
             }
           ]
         }
@@ -5299,7 +5299,7 @@
           "caseType": "Family-Based adjustment applications",
           "minMonths": 18,
           "maxMonths": 31,
-          "serviceRequestDate": "2024-05-14",
+          "serviceRequestDate": "2024-06-05",
           "history": [
             {
               "period": "2026-04",
@@ -5357,9 +5357,9 @@
       "cases": [
         {
           "caseType": "Family-Based adjustment applications",
-          "minMonths": 27,
+          "minMonths": 29,
           "maxMonths": 59,
-          "serviceRequestDate": "2022-01-18",
+          "serviceRequestDate": "2022-01-31",
           "history": [
             {
               "period": "2026-04",
@@ -5403,7 +5403,7 @@
             },
             {
               "period": "2026-12",
-              "min": 27,
+              "min": 29,
               "max": 59
             }
           ]
